@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/site.css?v=20261127e">
 </head>
 <body>
 <header>
@@ -130,7 +130,48 @@
   </div>
 </section>
 
-<section id="features">
+<section id="core">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">la flotta — the fleet</div>
+      <h2 data-i18n="core.h2">Every collector, managed from one console.</h2>
+      <p class="lead" data-i18n="core.lead">Guardare Core is the part of the console that runs the collectors themselves: provisioning, configuration, upgrades, and health, for every site from one place.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z"/><path d="M9 3v15M15 6v15"/></svg></div>
+        <h3 data-i18n="core.c1.h">Fleet at a glance</h3>
+        <p data-i18n="core.c1.p">Every collector across every customer on one map, with live health, telemetry rate, fleet uptime, and sync backlog. A wall mode puts it on the NOC screen.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg></div>
+        <h3 data-i18n="core.c2.h">Self-upgrading services</h3>
+        <p data-i18n="core.c2.p">Each collector reports the version of every microservice it runs, and auto-upgrade keeps them on the current release.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 9.5a4.25 4.25 0 0 1 .5 8.5H7z"/><path d="M12 12v5m0-5l-2 2m2-2l2 2"/></svg></div>
+        <h3 data-i18n="core.c3.h">Configuration from the cloud</h3>
+        <p data-i18n="core.c3.p">Collector settings are held in Guardare Cloud, revisioned, and delivered to the collector when you save.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 9l2 2-2 2M12.5 13H15"/></svg></div>
+        <h3 data-i18n="core.c4.h">Remote service and OS control</h3>
+        <p data-i18n="core.c4.p">Start, stop, and restart each service, see pending operating-system security updates and install them, and reboot the host from the console.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div>
+        <h3 data-i18n="core.c5.h">Collectors that monitor themselves</h3>
+        <p data-i18n="core.c5.p">CPU, memory, disk, and database graphs for every collector, with the heaviest consumers broken down by microservice.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="12" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v9M12 12H5v4.5M12 12h7v4.5"/></svg></div>
+        <h3 data-i18n="core.c6.h">One collector, many sites</h3>
+        <p data-i18n="core.c6.p">A single collector can serve many locations, and the uplink topology shows each collector’s secure path to the cloud.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features" class="mist">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">le funzionalità — the features</div>
@@ -170,13 +211,18 @@
     </div>
   </div>
 </section>
-<section id="roadmap" class="mist">
+<section id="roadmap">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">la strada — the road ahead</div>
       <h2 data-i18n="arch.road.h2">On the roadmap.</h2>
     </div>
-    <div class="grid cols-3">
+    <div class="grid cols-2">
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/><path d="M11 7.5h4a2 2 0 0 1 2 2V13M13 16.5H9a2 2 0 0 1-2-2V11"/></svg></div>
+        <h3 data-i18n="arch.road.red.h">Redundant collectors</h3>
+        <p data-i18n="arch.road.red.p">A second collector keeps monitoring running if the first goes offline, through a hardware or software failure.</p>
+      </div>
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><path d="M8 3h8l4 4v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M8 13l2.5 2.5L16 10"/></svg></div>
         <h3 data-i18n="arch.road.assess.h">Assessment reporting</h3>
@@ -202,7 +248,7 @@
     <p class="legal">© 2024–2026 VistaTech, Inc. · guardare [gwar-da-re] · un verbo italiano — to monitor · to watch · to observe</p>
   </div>
 </footer>
-<script src="/site.js"></script>
-<script src="/i18n.js"></script>
+<script src="/site.js?v=20261127e"></script>
+<script src="/i18n.js?v=20261127e"></script>
 </body>
 </html>
