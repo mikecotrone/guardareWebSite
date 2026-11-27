@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css?v=20261127e">
+<link rel="stylesheet" href="/site.css?v=20261127f">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","name":"VistaTech, Inc.","url":"https://guardare.io","brand":{"@type":"Brand","name":"Guardare"},
@@ -237,21 +237,31 @@
       <div class="eyebrow" data-i18n="int.eyebrow">le integrazioni — the integrations</div>
       <h2 data-i18n="int.h2">Plays well with your stack.</h2>
     </div>
-    <div class="grid cols-2">
+    <div class="grid cols-3">
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 6-2 6h16s-2-1-2-6"/><path d="M10 19a2 2 0 0 0 4 0"/></svg></div>
-        <h3>PagerDuty · Incident response</h3>
-        <p data-i18n="int.c1.p">Event and auto-clear notifications for continuous incident response. VistaTech runs PagerDuty for Guardare Managed Services.</p>
+        <h3 data-i18n="int.c1.h">On-call and incident response</h3>
+        <p data-i18n="int.c1.p">Event and auto-clear notifications go to PagerDuty or incident.io, so on-call is paged and stood down automatically. VistaTech runs PagerDuty for Guardare Managed Services.</p>
       </div>
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v4a2 2 0 0 0 0 4v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a2 2 0 0 0 0-4V6a1 1 0 0 1 1-1z"/><path d="M14 5v2M14 11v2M14 17v2"/></svg></div>
-        <h3>Jitbit &amp; TeamDynamix · ITSM ticketing</h3>
-        <p data-i18n="int.c2.p">Direct, bi-directional ticket integration. Events Director opens, updates, and resolves tickets automatically, with admin-selectable options controlling exactly how ticket flow behaves.</p>
+        <h3 data-i18n="int.c2.h">ITSM ticketing</h3>
+        <p data-i18n="int.c2.p">Tickets open, update, and resolve automatically. Assignment rules, on-call rotations, and escalation decide who gets each ticket.</p>
       </div>
       <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></div>
-        <h3>UptimeRobot · Import</h3>
-        <p data-i18n="int.c3.p">Bring existing UptimeRobot monitors into Guardare’s own Internet uptime checks with one import.</p>
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/><path d="M9 8h6"/></svg></div>
+        <h3 data-i18n="int.c3.h">Hudu · IT documentation</h3>
+        <p data-i18n="int.c3.p">Discovered devices and assets sync into Hudu automatically, so documentation stays current.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 4v10m0 0l-4-4m4 4l4-4"/><path d="M5 18h14"/><circle cx="19" cy="6" r="1.6"/></svg></div>
+        <h3 data-i18n="int.c5.h">UniFi Site Manager · Updates</h3>
+        <p data-i18n="int.c5.p">Read-only access to your UniFi account lists the updates each console is offered and alerts on them.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M7 16a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 7.5a4.25 4.25 0 0 1 .5 8.5H7z"/><path d="M9 19l-1 2M13 19l-1 2M17 19l-1 2"/></svg></div>
+        <h3 data-i18n="int.c6.h">Weather and radar</h3>
+        <p data-i18n="int.c6.p">Current conditions and live radar over every site on the fleet map, so you see the storm before the outage.</p>
       </div>
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M8.4 6.6c4 .8 7 1.6 7.2 4.9.1 2-1.5 3.5-3.6 4"/></svg></div>
@@ -259,6 +269,7 @@
         <p data-i18n="int.c4.p">YAML configuration versioning and upgrade management through the Guardare Helper. GitOps-driven provisioning and incident management.</p>
       </div>
     </div>
+    <p class="center" style="margin-top:34px;opacity:.85" data-i18n="int.note">Integrations are set once for the platform, and most can be overridden per tenant.</p>
   </div>
 </section>
 <section id="licensing">
@@ -325,7 +336,7 @@
     <p class="legal">© 2024–2026 VistaTech, Inc. · guardare [gwar-da-re] · un verbo italiano — to monitor · to watch · to observe</p>
   </div>
 </footer>
-<script src="/site.js?v=20261127e"></script>
-<script src="/i18n.js?v=20261127e"></script>
+<script src="/site.js?v=20261127f"></script>
+<script src="/i18n.js?v=20261127f"></script>
 </body>
 </html>
