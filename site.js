@@ -31,3 +31,44 @@ if (plx.length && !rm && matchMedia('(pointer:fine)').matches) {
   addEventListener('scroll', plxScroll, {passive:true});
   plxScroll();
 }
+
+/* click-to-zoom for screenshots */
+(function(){
+  var shots = [].slice.call(document.querySelectorAll('.shot img'));
+  if (!shots.length) return;
+  var box = null, last = null;
+  function close(){
+    if (!box) return;
+    document.body.removeChild(box); box = null;
+    document.documentElement.classList.remove('zoom-open');
+    document.removeEventListener('keydown', onKey);
+    if (last) last.focus();
+  }
+  function onKey(e){ if (e.key === 'Escape' || e.key === 'Esc') close(); }
+  function open(img){
+    close(); last = img;
+    box = document.createElement('div');
+    box.className = 'zoom';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', img.alt);
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'zoom-close'; btn.setAttribute('aria-label', 'Close'); btn.innerHTML = '&times;';
+    var big = document.createElement('img');
+    big.src = img.currentSrc || img.src; big.alt = img.alt;
+    box.appendChild(btn); box.appendChild(big);
+    box.addEventListener('click', close);
+    document.body.appendChild(box);
+    document.documentElement.classList.add('zoom-open');
+    document.addEventListener('keydown', onKey);
+    btn.focus();
+  }
+  shots.forEach(function(img){
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('role', 'button');
+    img.addEventListener('click', function(){ open(img); });
+    img.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(img); }
+    });
+  });
+})();
