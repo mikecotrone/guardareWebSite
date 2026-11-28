@@ -39,6 +39,8 @@
   .shot-bar{display:flex;gap:6px;padding:10px 14px;background:#E6ECEC}
   .shot-bar span{width:9px;height:9px;border-radius:50%;background:rgba(47,68,68,.28)}
   .shot img{display:block;width:100%;height:auto}
+  .shot.diagram{max-width:1040px;margin:0 auto 48px}
+  .shot.diagram .shot-frame{background:#F5F7F7}
   .shot img{cursor:zoom-in}
   .shot img:focus-visible{outline:3px solid var(--teal-bright);outline-offset:-3px}
   .zoom{position:fixed;inset:0;z-index:1000;background:rgba(20,32,32,.88);display:flex;overflow:auto;padding:28px;cursor:zoom-out;animation:zoomIn .18s ease}
