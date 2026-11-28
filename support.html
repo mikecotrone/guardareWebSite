@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css?v=20261127i">
+<link rel="stylesheet" href="/site.css?v=20261127j">
 <style>
   .draft{background:#FFF4D6;color:#6B5200;text-align:center;font-size:.9rem;font-weight:600;padding:10px 16px;border-bottom:1px solid #F0DFA8}
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
@@ -64,7 +64,8 @@
       <li><a href="/architecture" data-i18n="nav.platform">Platform</a></li>
       <li><a href="/story" data-i18n="nav.story">Story</a></li>
       <li><a href="/releases" data-i18n="nav.releases">Releases</a></li>
-      <li><a href="/support" class="active">Support</a></li>
+      <li><a href="/support" class="active" data-i18n="nav.support">Support</a></li>
+      <li><a href="/cloud" data-i18n="nav.cloud">Cloud</a></li>
       <li><a href="/community" data-i18n="nav.community">Community</a></li>
       <li><a href="/#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
@@ -77,7 +78,7 @@
     <div class="container">
     <div class="eyebrow">il supporto — the support</div>
     <h1>Free to run. Backed by the people who build it.</h1>
-    <p class="sub">Guardare carries no license fee and no per-device charge. Optional support subscriptions and hosted Guardare Cloud come from VistaTech, the team that writes the platform and runs it every day.</p>
+    <p class="sub">Guardare carries no license fee and no per-device charge. Optional support subscriptions come from VistaTech, the team that writes the platform and runs it every day.</p>
   </div>
 </section>
 <section id="plans">
@@ -158,43 +159,7 @@
     </div>
   </div>
 </section>
-<section id="hosted">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">ospitato — hosted</div>
-      <h2>Hosted Guardare Cloud.</h2>
-      <p class="lead">Guardare Cloud is open source and yours to host. If you would rather not, VistaTech runs a dedicated instance for you: patched, backed up and upgraded, with Standard support included.</p>
-    </div>
-    <div class="plans">
-      <div class="plan">
-        <h3>Cloud Small</h3>
-        <p class="for">A dedicated instance for a single organization or a small MSP.</p>
-        <div class="price">From $TBD <small>/ month</small></div>
-        <div class="bill">Billed annually</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Up to 5 collectors</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Dedicated instance, not shared</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Daily backups</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Patching and upgrades by VistaTech</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Standard support included</span></li></ul>
-        <a class="pill ghost" href="/#contact">Talk to us</a>
-      </div>
-      <div class="plan feat"><span class="tag">Most chosen</span>
-        <h3>Cloud Medium</h3>
-        <p class="for">For growing MSPs and multi-site enterprises.</p>
-        <div class="price">From $TBD <small>/ month</small></div>
-        <div class="bill">Billed annually</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Up to 20 collectors</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Dedicated instance, not shared</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Daily backups</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Patching and upgrades by VistaTech</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Standard support included</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Your own domain for status pages</span></li></ul>
-        <a class="pill" href="/#contact">Talk to us</a>
-      </div>
-      <div class="plan">
-        <h3>Cloud Large</h3>
-        <p class="for">For large fleets and ISPs.</p>
-        <div class="price">Custom</div>
-        <div class="bill">Annual agreement</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>50 collectors and up</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Dedicated instance sized to your fleet</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Daily backups with longer retention</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Patching and upgrades by VistaTech</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Choice of region</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Pairs with Business or Premier support</span></li></ul>
-        <a class="pill" href="/#contact">Request a quote</a>
-      </div>
-    </div>
-    <p class="center" style="margin-top:30px;opacity:.8;font-size:.92rem">Every hosted plan can be upgraded to Business or Premier support.</p>
-  </div>
-</section>
-<section id="services" class="mist">
+<section id="services">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">i servizi — the services</div>
@@ -229,7 +194,7 @@
     </div>
   </div>
 </section>
-<section id="faq">
+<section id="faq" class="mist">
   <div class="container">
     <div class="section-head">
       <div class="eyebrow">le domande — the questions</div>
@@ -239,7 +204,7 @@
       <div><h3>Is Guardare really free?</h3><p>Yes. The full platform is planned to release as open source in 2027, with no license fee and no per-device charge. A support subscription is optional.</p></div>
       <div><h3>Do you count devices, sites or metrics?</h3><p>No. Support is priced by coverage level and the number of collectors. Monitor as much as each collector can carry.</p></div>
       <div><h3>What counts as a collector?</h3><p>A collector is one Guardare installation that gathers data, usually one per site or one for a group of nearby sites.</p></div>
-      <div><h3>Can we host Guardare Cloud ourselves?</h3><p>Yes. Hosted Guardare Cloud is a convenience, not a requirement. Self-hosted and hosted deployments run the same software.</p></div>
+      <div><h3>Does a support subscription include hosting?</h3><p>No. Support and hosting are separate. Guardare Cloud is yours to host, or VistaTech can host it for you: see <a href="/cloud">hosted Guardare Cloud</a>.</p></div>
       <div><h3>What happens if we outgrow our plan?</h3><p>You move to the next plan or band, and the unused part of your current term is credited.</p></div>
     </div>
     <p class="center" style="margin-top:44px"><a class="pill" style="background:var(--teal-bright);border-color:var(--teal-bright)" href="/#contact">Talk to us</a></p>
@@ -253,7 +218,7 @@
     <p class="legal">© 2024–2026 VistaTech, Inc. · guardare [gwar-da-re] · un verbo italiano — to monitor · to watch · to observe</p>
   </div>
 </footer>
-<script src="/site.js?v=20261127i"></script>
-<script src="/i18n.js?v=20261127i"></script>
+<script src="/site.js?v=20261127j"></script>
+<script src="/i18n.js?v=20261127j"></script>
 </body>
 </html>

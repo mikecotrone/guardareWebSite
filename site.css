@@ -147,6 +147,12 @@
     .cols-4{grid-template-columns:repeat(2,1fr)}
     .cols-3{grid-template-columns:repeat(2,1fr)}
   }
+  @media (max-width: 1100px){
+    .nav{gap:16px}
+    .nav ul{gap:20px;min-width:0;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .nav ul::-webkit-scrollbar{display:none}
+    .nav ul a{font-size:.9rem;white-space:nowrap}
+  }
   @media (max-width: 760px){
     section{padding:72px 0}
     .nav ul{gap:16px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
