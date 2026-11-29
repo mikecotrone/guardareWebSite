@@ -293,3 +293,4 @@
   .lang-menu a:hover{background:rgba(0,0,0,.04);color:var(--teal)}
   .lang-menu a[aria-current="true"]{color:var(--teal)}
 .hero h1{text-wrap:balance}
+@media (max-width: 760px){.hero h1 .ln{display:block}}
