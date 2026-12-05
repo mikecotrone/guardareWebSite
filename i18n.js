@@ -535,7 +535,14 @@
       'fx.money.ent': "Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so coverage is never rationed by the bill. Support subscriptions, professional services and sponsored development come from VistaTech, the team that writes the platform.",
       'fx.money.msp': "Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so each tenant you add costs you nothing in licensing. Support subscriptions, professional services and sponsored development come from VistaTech, which can also host Guardare Cloud for you.",
       'fx.money.isp': "Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so the bill does not grow with the footprint. Support comes from VistaTech, with round-the-clock response and an agreement written around your footprint.",
-      'fx.money.support': "See support subscriptions"
+      'fx.money.support': "See support subscriptions",
+      'fx.power.h2': "Power, down to the outlet",
+      'fx.power.p': "UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.",
+      'fx.power.p.msp': "Each customer’s UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.",
+      'fx.power.ups.h': "UPS",
+      'fx.power.ups.p': "Whether it is on utility or battery, its load, battery charge and remaining runtime, with a day of history and an alert rule one click away.",
+      'fx.power.pdu.h': "Power distribution",
+      'fx.power.pdu.p': "Total draw against the unit’s budget and the watts and amps on every outlet, so you know what each device is pulling."
     },
 
     it: {
@@ -1064,7 +1071,14 @@
       'fx.money.ent': "Il rilascio di Guardare come open source è previsto nel 2027, senza costi di licenza né tariffe per dispositivo, così la copertura non viene mai razionata dal costo. Abbonamenti di supporto, servizi professionali e sviluppo sponsorizzato sono offerti da VistaTech, il team che scrive la piattaforma.",
       'fx.money.msp': "Il rilascio di Guardare come open source è previsto nel 2027, senza costi di licenza né tariffe per dispositivo, così ogni tenant che aggiungi non ti costa nulla in licenze. Abbonamenti di supporto, servizi professionali e sviluppo sponsorizzato sono offerti da VistaTech, che può anche ospitare Guardare Cloud per te.",
       'fx.money.isp': "Il rilascio di Guardare come open source è previsto nel 2027, senza costi di licenza né tariffe per dispositivo, così il costo non cresce con l’infrastruttura. Il supporto è offerto da VistaTech, con risposta 24 ore su 24 e un contratto costruito sulla tua presenza sul territorio.",
-      'fx.money.support': "Vedi gli abbonamenti di supporto"
+      'fx.money.support': "Vedi gli abbonamenti di supporto",
+      'fx.power.h2': "L’alimentazione, fino alla singola presa",
+      'fx.power.p': "UPS e PDU intelligenti stanno nella stessa console degli apparati che alimentano, così l’alimentazione è sorvegliata insieme a tutto ciò che tiene acceso.",
+      'fx.power.p.msp': "Gli UPS e le PDU intelligenti di ogni cliente stanno nella stessa console degli apparati che alimentano, così l’alimentazione è sorvegliata insieme a tutto ciò che tiene acceso.",
+      'fx.power.ups.h': "UPS",
+      'fx.power.ups.p': "Se è su rete o su batteria, il carico, la carica della batteria e l’autonomia residua, con lo storico di un giorno e una regola di alert a un clic.",
+      'fx.power.pdu.h': "Distribuzione dell’alimentazione",
+      'fx.power.pdu.p': "Assorbimento totale rispetto al budget dell’unità e watt e ampere di ogni presa, così sai quanto assorbe ogni dispositivo."
     },
 
     pt: {
@@ -1593,7 +1607,14 @@
       'fx.money.ent': "O Guardare tem lançamento previsto como open source em 2027, sem taxa de licença e sem cobrança por dispositivo, de modo que a cobertura nunca é racionada pela conta. Assinaturas de suporte, serviços profissionais e desenvolvimento patrocinado são oferecidos pela VistaTech, a equipe que escreve a plataforma.",
       'fx.money.msp': "O Guardare tem lançamento previsto como open source em 2027, sem taxa de licença e sem cobrança por dispositivo, de modo que cada tenant que você adiciona não custa nada em licenças. Assinaturas de suporte, serviços profissionais e desenvolvimento patrocinado são oferecidos pela VistaTech, que também pode hospedar a Guardare Cloud para você.",
       'fx.money.isp': "O Guardare tem lançamento previsto como open source em 2027, sem taxa de licença e sem cobrança por dispositivo, de modo que a conta não cresce com a área de atuação. O suporte é oferecido pela VistaTech, com resposta 24 horas por dia e um contrato elaborado em torno da sua área de atuação.",
-      'fx.money.support': "Ver assinaturas de suporte"
+      'fx.money.support': "Ver assinaturas de suporte",
+      'fx.power.h2': "Energia, até a tomada",
+      'fx.power.p': "No-breaks e PDUs inteligentes ficam no mesmo console dos equipamentos que alimentam, e assim a energia é vigiada junto com tudo o que ela mantém funcionando.",
+      'fx.power.p.msp': "Os no-breaks e as PDUs inteligentes de cada cliente ficam no mesmo console dos equipamentos que alimentam, e assim a energia é vigiada junto com tudo o que ela mantém funcionando.",
+      'fx.power.ups.h': "No-break (UPS)",
+      'fx.power.ups.p': "Se está na rede elétrica ou na bateria, a carga, a carga da bateria e a autonomia restante, com um dia de histórico e uma regra de alerta a um clique.",
+      'fx.power.pdu.h': "Distribuição de energia",
+      'fx.power.pdu.p': "Consumo total em relação ao limite da unidade e os watts e ampères de cada tomada, para você saber quanto cada dispositivo consome."
     },
 
     fr: {
@@ -2122,7 +2143,14 @@
       'fx.money.ent': "La publication de Guardare en open source est prévue pour 2027, sans frais de licence ni facturation par équipement, de sorte que la couverture n’est jamais rationnée par la facture. Les abonnements de support, les services professionnels et le développement sponsorisé sont proposés par VistaTech, l’équipe qui écrit la plateforme.",
       'fx.money.msp': "La publication de Guardare en open source est prévue pour 2027, sans frais de licence ni facturation par équipement, de sorte que chaque tenant ajouté ne vous coûte rien en licences. Les abonnements de support, les services professionnels et le développement sponsorisé sont proposés par VistaTech, qui peut aussi héberger Guardare Cloud pour vous.",
       'fx.money.isp': "La publication de Guardare en open source est prévue pour 2027, sans frais de licence ni facturation par équipement, de sorte que la facture ne grossit pas avec le périmètre. Le support est assuré par VistaTech, avec une réponse 24 heures sur 24 et un contrat rédigé autour de votre périmètre.",
-      'fx.money.support': "Voir les abonnements de support"
+      'fx.money.support': "Voir les abonnements de support",
+      'fx.power.h2': "L’alimentation, jusqu’à la prise",
+      'fx.power.p': "Les onduleurs et les PDU intelligents se trouvent dans la même console que les équipements qu’ils alimentent, de sorte que l’alimentation est surveillée avec tout ce qu’elle maintient en service.",
+      'fx.power.p.msp': "Les onduleurs et les PDU intelligents de chaque client se trouvent dans la même console que les équipements qu’ils alimentent, de sorte que l’alimentation est surveillée avec tout ce qu’elle maintient en service.",
+      'fx.power.ups.h': "Onduleur",
+      'fx.power.ups.p': "S’il est sur secteur ou sur batterie, sa charge, le niveau de la batterie et l’autonomie restante, avec une journée d’historique et une règle d’alerte à un clic.",
+      'fx.power.pdu.h': "Distribution électrique",
+      'fx.power.pdu.p': "Consommation totale par rapport au budget de l’unité, et les watts et ampères de chaque prise, pour savoir ce que consomme chaque équipement."
     },
 
     es: {
@@ -2651,7 +2679,14 @@
       'fx.money.ent': "Está previsto que Guardare se publique como open source en 2027, sin coste de licencia ni cargo por dispositivo, de modo que la cobertura nunca se raciona por la factura. Las suscripciones de soporte, los servicios profesionales y el desarrollo patrocinado los ofrece VistaTech, el equipo que escribe la plataforma.",
       'fx.money.msp': "Está previsto que Guardare se publique como open source en 2027, sin coste de licencia ni cargo por dispositivo, de modo que cada tenant que añades no te cuesta nada en licencias. Las suscripciones de soporte, los servicios profesionales y el desarrollo patrocinado los ofrece VistaTech, que también puede alojar Guardare Cloud por ti.",
       'fx.money.isp': "Está previsto que Guardare se publique como open source en 2027, sin coste de licencia ni cargo por dispositivo, de modo que la factura no crece con la huella. El soporte lo ofrece VistaTech, con respuesta las 24 horas y un contrato redactado en torno a tu huella.",
-      'fx.money.support': "Ver suscripciones de soporte"
+      'fx.money.support': "Ver suscripciones de soporte",
+      'fx.power.h2': "La energía, hasta el enchufe",
+      'fx.power.p': "Los SAI y las PDU inteligentes están en la misma consola que los equipos que alimentan, de modo que la energía se vigila junto con todo lo que mantiene en marcha.",
+      'fx.power.p.msp': "Los SAI y las PDU inteligentes de cada cliente están en la misma consola que los equipos que alimentan, de modo que la energía se vigila junto con todo lo que mantiene en marcha.",
+      'fx.power.ups.h': "SAI",
+      'fx.power.ups.p': "Si está en red eléctrica o en batería, su carga, la carga de la batería y la autonomía restante, con un día de histórico y una regla de alerta a un clic.",
+      'fx.power.pdu.h': "Distribución de energía",
+      'fx.power.pdu.p': "Consumo total frente al presupuesto de la unidad y los vatios y amperios de cada toma, para saber cuánto consume cada dispositivo."
     }
   };
 

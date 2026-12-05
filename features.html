@@ -52,6 +52,10 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 .fx-q{display:flex;flex-direction:column;gap:6px}
 .fx-q button{display:block;width:100%;text-align:left;cursor:pointer;border:0;border-left:4px solid transparent;border-radius:0 10px 10px 0;background:transparent;color:var(--ink);opacity:.8;font:inherit;font-size:1.12rem;line-height:1.35;padding:16px 18px;min-height:44px}
 .fx-q button[aria-pressed="true"]{border-left-color:var(--teal-bright);background:var(--mist);opacity:1;font-weight:600}
+.mist .fx-q button[aria-pressed="true"]{background:#fff}
+.fx-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.fx-pair h3{margin:18px 0 0;font-size:1.1rem;font-weight:600}
+.fx-pair p{margin:6px 0 0;line-height:1.65;opacity:.86}
 .fx-panel{display:none}
 .fx-panel.on{display:block}
 .fx-why p{margin:24px 0 0;font-size:1.2rem;font-weight:600;line-height:1.55;max-width:52ch}
@@ -59,7 +63,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 .fx-cta{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .fx-ghost{display:inline-block;padding:13px 30px;border-radius:999px;border:1.5px solid var(--teal);color:var(--teal);font-weight:600;font-size:.98rem}
 .fx-ghost:hover{background:var(--teal);color:#fff}
-@media (max-width:720px){.fx{padding:52px 0}.fx-lead p{font-size:1.25rem}.aud-switch{border-radius:22px}.aud-switch button{flex:1 1 100%}}
+@media (max-width:720px){.fx-pair{grid-template-columns:1fr}.fx{padding:52px 0}.fx-lead p{font-size:1.25rem}.aud-switch{border-radius:22px}.aud-switch button{flex:1 1 100%}}
 </style>
 </head>
 <body data-audience="ent">
@@ -116,7 +120,17 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-dashboard.webp" width="1600" height="929" loading="lazy" style="height:auto" alt="Guardare console: voice dashboard with calls in progress, phones online and trunk status"></div></figure></div>
   </div>
 </section>
-<section id="escalation" class="fx">
+<section id="power" class="fx">
+  <div class="container">
+    <h2 data-i18n="fx.power.h2">Power, down to the outlet</h2>
+    <div class="fx-intro wide"><p data-aud="ent isp" data-i18n="fx.power.p">UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.</p><p data-aud="msp" data-i18n="fx.power.p.msp">Each customer’s UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.</p></div>
+    <div class="fx-pair">
+      <div><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-power-ups.webp" width="1600" height="922" loading="lazy" style="height:auto" alt="Guardare console: a rack UPS drawn front and rear with load, battery charge and runtime"></div></figure><h3 data-i18n="fx.power.ups.h">UPS</h3><p data-i18n="fx.power.ups.p">Whether it is on utility or battery, its load, battery charge and remaining runtime, with a day of history and an alert rule one click away.</p></div>
+      <div><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-power-pdu.webp" width="1600" height="922" loading="lazy" style="height:auto" alt="Guardare console: a smart PDU with the draw on every outlet and total power against its budget"></div></figure><h3 data-i18n="fx.power.pdu.h">Power distribution</h3><p data-i18n="fx.power.pdu.p">Total draw against the unit’s budget and the watts and amps on every outlet, so you know what each device is pulling.</p></div>
+    </div>
+  </div>
+</section>
+<section id="escalation" class="fx mist">
   <div class="container">
     <h2 data-i18n="fx.solve.h2">Solve the hard ones</h2>
     <p class="fx-intro wide" data-i18n="fx.solve.p">The escalation toolkit: what a tier 2 or tier 3 engineer opens when the ticket lands on their desk. Pick the question you would be asking.</p>
@@ -126,7 +140,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="demo" class="fx mist">
+<section id="demo" class="fx">
   <div class="container">
     <h2 class="fx-big" data-i18n="fx.money.h2">The software is free. The help is optional.</h2>
     <div class="fx-intro wide"><p data-aud="ent" data-i18n="fx.money.ent">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so coverage is never rationed by the bill. Support subscriptions, professional services and sponsored development come from VistaTech, the team that writes the platform.</p><p data-aud="msp" data-i18n="fx.money.msp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so each tenant you add costs you nothing in licensing. Support subscriptions, professional services and sponsored development come from VistaTech, which can also host Guardare Cloud for you.</p><p data-aud="isp" data-i18n="fx.money.isp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so the bill does not grow with the footprint. Support comes from VistaTech, with round-the-clock response and an agreement written around your footprint.</p></div>
@@ -163,6 +177,6 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 })();
 </script>
 <script src="/site.js?v=20261129b"></script>
-<script src="/i18n.js?v=20261205d"></script>
+<script src="/i18n.js?v=20261205e"></script>
 </body>
 </html>
