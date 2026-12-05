@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guardare — le funzionalità · Features</title>
-<meta name="description" content="Guardare features, shown in the product: bandwidth and resource utilization, spanning tree, transceiver and copper health, Internet uptime, IP SLA, event ingestion, video and access control.">
+<meta name="description" content="Guardare features for enterprises, MSPs and ISPs: one console for daily operations and tier 2 and tier 3 troubleshooting, across network, voice, video and access control.">
 <link rel="canonical" href="https://guardare.io/features">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Guardare">
@@ -23,8 +23,46 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css?v=20261129b">
+<style>
+.aud-switch{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:6px;margin-top:30px;border-radius:999px;background:rgba(255,255,255,.12)}
+.aud-switch button{cursor:pointer;border:0;border-radius:999px;padding:12px 24px;min-height:44px;font:inherit;font-size:1rem;font-weight:600;background:transparent;color:#fff}
+.aud-switch button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.aud-switch button:focus-visible,.fx-q button:focus-visible{outline:3px solid var(--teal-bright);outline-offset:3px}
+[data-aud]{display:none}
+body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~="msp"],body[data-audience="isp"] [data-aud~="isp"]{display:block}
+.fx{padding:72px 0}
+.fx.fx-lead{padding:64px 0 0}
+.fx-lead p{margin:0 auto;max-width:46ch;text-align:center;font-size:1.5rem;font-weight:300;line-height:1.45}
+.fx h2{margin:0;font-weight:300;font-size:2rem;line-height:1.2}
+.fx h2.fx-big{font-size:2.3rem;max-width:20ch}
+.fx-intro,.fx-intro p{margin:10px 0 24px;font-size:1.05rem;line-height:1.65;max-width:42ch;opacity:.86}
+.fx-intro p{margin:0;opacity:1}
+.fx-intro.wide,.fx-intro.wide p{max-width:62ch}
+.fx-two{display:flex;flex-wrap:wrap;gap:36px 56px;align-items:flex-start}
+.fx-two.rev{flex-direction:row-reverse;align-items:center}
+.fx-side{flex:1 1 320px;min-width:0}
+.fx-main{flex:1.3 1 420px;min-width:0}
+.fx .shot{margin:0}
+.fx-list>div{padding:18px 0;border-top:1px solid var(--line)}
+.fx-list h3{margin:0;font-size:1.1rem;font-weight:600}
+.fx-list p{margin:6px 0 0;line-height:1.65;max-width:58ch;opacity:.86}
+.fx-points{list-style:none;margin:0;padding:0;max-width:46ch}
+.fx-points li{padding:12px 0;border-top:1px solid var(--line);line-height:1.6}
+.fx-points strong,.fx-where strong{font-weight:600}
+.fx-q{display:flex;flex-direction:column;gap:6px}
+.fx-q button{display:block;width:100%;text-align:left;cursor:pointer;border:0;border-left:4px solid transparent;border-radius:0 10px 10px 0;background:transparent;color:var(--ink);opacity:.8;font:inherit;font-size:1.12rem;line-height:1.35;padding:16px 18px;min-height:44px}
+.fx-q button[aria-pressed="true"]{border-left-color:var(--teal-bright);background:var(--mist);opacity:1;font-weight:600}
+.fx-panel{display:none}
+.fx-panel.on{display:block}
+.fx-why p{margin:24px 0 0;font-size:1.2rem;font-weight:600;line-height:1.55;max-width:52ch}
+.fx-where{margin:12px 0 0;font-size:.9rem}
+.fx-cta{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.fx-ghost{display:inline-block;padding:13px 30px;border-radius:999px;border:1.5px solid var(--teal);color:var(--teal);font-weight:600;font-size:.98rem}
+.fx-ghost:hover{background:var(--teal);color:#fff}
+@media (max-width:720px){.fx{padding:52px 0}.fx-lead p{font-size:1.25rem}.aud-switch{border-radius:22px}.aud-switch button{flex:1 1 100%}}
+</style>
 </head>
-<body>
+<body data-audience="ent">
 <header>
   <div class="container nav">
     <a class="logo" href="/" aria-label="Guardare home"><img src="data:image/png;base64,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" alt="Guardare"></a>
@@ -46,175 +84,53 @@
   <div class="bokeh" aria-hidden="true" data-plx="0.28"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="container">
     <div class="eyebrow">il prodotto — the product</div>
-    <h1 data-i18n="ft.h1">See what Guardare sees.</h1>
-    <p class="sub" data-i18n="ft.sub">Every screen on this page is the Guardare console in daily use across VistaTech-managed networks.</p>
-  </div>
-</section>
-<section id="network">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">la rete — the network</div>
-      <h2 data-i18n="ft.net.h2">Know what every port and device is doing.</h2>
-    </div>
-    <div class="feats c2">
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-inventory.webp" width="1600" height="925" loading="lazy" style="height:auto" alt="Guardare console: network device inventory with a switch detail panel showing state, software, uplink and ports"></div>
-        <figcaption><h3 data-i18n="ft.inv.h">Network inventory</h3><p data-i18n="ft.inv.p">Every switch, access point, and console across every site in one list you can sort, filter, and export, with firmware and updates on offer. Open a device for its uplink, ports, and LLDP neighbors.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-bandwidth.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: bandwidth utilization for a switch port, with throughput and utilization graphs"></div>
-        <figcaption><h3 data-i18n="ft.bw.h">Bandwidth utilization</h3><p data-i18n="ft.bw.p">Throughput and utilization of any port against its speed, with a threshold line where it matters and the busiest ports of the device alongside. Create an alert rule directly from the graph.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-resources.webp" width="1600" height="908" loading="lazy" style="height:auto" alt="Guardare console: CPU, memory, temperature and PoE consumption graphs for a switch"></div>
-        <figcaption><h3 data-i18n="ft.res.h">Resource utilization</h3><p data-i18n="ft.res.p">CPU, memory, temperature, and PoE consumption for each device, now and over time, with an alert rule one click away.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-stp.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: spanning tree topology with the elected root bridge and its links"></div>
-        <figcaption><h3 data-i18n="ft.stp.h">Spanning tree</h3><p data-i18n="ft.stp.p">Which bridge is root, which ports are blocking, and when the tree last reconverged. The topology is drawn closet by closet, with link errors shown on every bridge.</p></figcaption>
-      </figure>
+    <h1 data-i18n="fx.h1">The console your NOC runs on, and the one your engineers escalate into.</h1>
+    <p class="sub" data-i18n="fx.sub">Day-to-day operations and tier 2 and tier 3 troubleshooting usually live in separate tools. Guardare puts them in one. Tell us who you are and we will show you why that matters.</p>
+    <div class="aud-switch" role="group" aria-label="Choose your organization">
+      <button type="button" data-audience="ent" aria-pressed="true" data-i18n="fx.aud.ent">I’m an enterprise</button>
+      <button type="button" data-audience="msp" aria-pressed="false" data-i18n="fx.aud.msp">I’m an MSP</button>
+      <button type="button" data-audience="isp" aria-pressed="false" data-i18n="fx.aud.isp">I’m an ISP</button>
     </div>
   </div>
 </section>
-<section id="physical" class="mist">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">lo strato fisico — the physical layer</div>
-      <h2 data-i18n="ft.phy.h2">Find the failing fiber and the failing cable.</h2>
+<section class="fx fx-lead">
+  <div class="container"><p data-aud="ent" data-i18n="fx.lead.ent">For a large environment, with thousands of devices across many sites, one console replaces the monitoring tool and the engineering tools beside it. Tier 1 and tier 3 look at the same screen.</p><p data-aud="msp" data-i18n="fx.lead.msp">For an MSP, Guardare Cloud is the backbone of the practice: every customer is a tenant, your NOC works them all from one console, and your senior engineers escalate inside it.</p><p data-aud="isp" data-i18n="fx.lead.isp">For an ISP, the network is the product. Guardare gives the NOC one console for the whole footprint, and gives senior engineers the tools to find the fault inside it.</p></div>
+</section>
+<section id="operations" class="fx">
+  <div class="container fx-two">
+    <div class="fx-side">
+      <h2 data-i18n="fx.run.h2">Run the day</h2>
+      <p class="fx-intro" data-i18n="fx.run.p">The operational backbone: what the NOC and the service desk keep open all shift.</p>
+      <figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-events.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: event ingestion with parsed syslog lines and severity counts"></div></figure>
     </div>
-    <div class="feats c2">
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-transceivers.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: transceiver health with receive and transmit light levels and a verdict"></div>
-        <figcaption><h3 data-i18n="ft.dom.h">Transceiver health</h3><p data-i18n="ft.dom.p">Receive and transmit light levels on every optic, measured against the module’s limits and the far end. Guardare calculates the loss on each strand and states the verdict in plain language.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-copper.webp" width="1600" height="904" loading="lazy" style="height:auto" alt="Guardare console: copper health for a port with receive errors and a verdict"></div>
-        <figcaption><h3 data-i18n="ft.cu.h">Copper health</h3><p data-i18n="ft.cu.p">Errors, drops, flaps, and negotiation on every copper port with a link. Each problem port carries a verdict that says which direction the damage is coming from.</p></figcaption>
-      </figure>
+    <div class="fx-main fx-list"><div><h3 data-i18n="fx.op1.h">Inventory</h3><p data-aud="ent" data-i18n="fx.op1.ent">Every device across every site in one list, organized by technology, that you can sort, filter and export, with firmware and the updates on offer.</p><p data-aud="msp" data-i18n="fx.op1.msp">Every device you manage in one list, organized by tenant first and then by technology, with firmware and the updates on offer.</p><p data-aud="isp" data-i18n="fx.op1.isp">Every device across your footprint in one list you can sort, filter and export, with firmware and the updates on offer.</p></div><div><h3 data-i18n="fx.op2.h">Events, incidents and alerting</h3><p data-aud="ent" data-i18n="fx.op2.ent">Log lines are parsed and the noise tuned out. When a rule matches, Guardare alerts down the channels you configured for it: a ticket in your ITSM platform, a notification to on-call, or both.</p><p data-aud="msp" data-i18n="fx.op2.msp">When a rule matches, Guardare alerts down the channels you configured for it, such as a ticket in your ITSM platform. Set a rule to auto-clear and the alert closes when the fault does.</p><p data-aud="isp" data-i18n="fx.op2.isp">When a rule matches, Guardare alerts down the channels you configured for it: a ticket in your ITSM platform, a notification to on-call, or both.</p></div><div><h3 data-i18n="fx.op3.h">Maintenance windows</h3><p data-aud="ent" data-i18n="fx.op3.ent">Schedule change night once. It carries through to the ITSM integration, so planned work does not page on-call.</p><p data-aud="msp" data-i18n="fx.op3.msp">Schedule a customer’s change window once. It carries through to the ITSM integration, so your on-call is not paged for work you planned.</p><p data-aud="isp" data-i18n="fx.op3.isp">Schedule a maintenance window once. It carries through to the ITSM integration, so planned work does not page on-call.</p></div><div><h3 data-i18n="fx.op4.h">Uptime and status pages</h3><p data-aud="ent" data-i18n="fx.op4.ent">Checks from the Internet against every site, and a live status page for the departments that depend on the network.</p><p data-aud="msp" data-i18n="fx.op4.msp">A stakeholder-facing status page for each customer: something they open instead of calling you. How you offer it is your decision.</p><p data-aud="isp" data-i18n="fx.op4.isp">Checks from the Internet against each site, and a status page your stakeholders can open during an outage.</p></div><div><h3 data-i18n="fx.op5.h">Tenants, roles and audit</h3><p data-aud="ent" data-i18n="fx.op5.ent">Six roles enforced on every request, two-step sign-in and an audit log ready for the security review.</p><p data-aud="msp" data-i18n="fx.op5.msp">The customer is the tenant. Multi-Tenant by design, with six roles, two-step sign-in and an audit log.</p><p data-aud="isp" data-i18n="fx.op5.isp">Six roles enforced on every request, two-step sign-in and an audit log.</p></div><div><h3 data-i18n="fx.op6.h">Cameras, recorders and doors</h3><p data-aud="ent" data-i18n="fx.op6.ent">Building systems under the same watch as the network, so facilities and IT read from one console.</p><p data-aud="msp" data-i18n="fx.op6.msp">Add video and door access to what you manage for a customer without adding another tool to your stack.</p><p data-aud="isp" data-i18n="fx.op6.isp">Cameras, recorders and door access at your own facilities, under the same watch as the network.</p></div></div>
+  </div>
+</section>
+<section id="voice" class="fx mist">
+  <div class="container fx-two rev">
+    <div class="fx-side">
+      <h2 data-i18n="fx.voice.h2">Voice, under the same watch</h2>
+      <div class="fx-intro"><p data-aud="ent isp" data-i18n="fx.voice.p">The phone system sits in the same console as the network that carries it, so a voice complaint and a network fault are looked at together.</p><p data-aud="msp" data-i18n="fx.voice.p.msp">Each customer’s phone system sits in the same console as their network, so a voice complaint and a network fault are looked at together.</p></div>
+      <ul class="fx-points"><li><strong data-i18n="fx.voice.l1h">On a call now.</strong> <span data-i18n="fx.voice.l1">Each call in progress and where it is in the phone system.</span></li><li><strong data-i18n="fx.voice.l2h">Phones online.</strong> <span data-i18n="fx.voice.l2">How many phones are online, and which are not.</span></li><li><strong data-i18n="fx.voice.l3h">Calls and trunks.</strong> <span data-i18n="fx.voice.l3">Calls answered, missed and failed, with the status of each SIP trunk.</span></li></ul>
+    </div>
+    <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-dashboard.webp" width="1600" height="929" loading="lazy" style="height:auto" alt="Guardare console: voice dashboard with calls in progress, phones online and trunk status"></div></figure></div>
+  </div>
+</section>
+<section id="escalation" class="fx">
+  <div class="container">
+    <h2 data-i18n="fx.solve.h2">Solve the hard ones</h2>
+    <p class="fx-intro wide" data-i18n="fx.solve.p">The escalation toolkit: what a tier 2 or tier 3 engineer opens when the ticket lands on their desk. Pick the question you would be asking.</p>
+    <div class="fx-two">
+      <div class="fx-side fx-q"><button type="button" data-q="1" aria-pressed="true" data-i18n="fx.q1.ask">Is it the fiber or the switch?</button><button type="button" data-q="2" aria-pressed="false" data-i18n="fx.q2.ask">Where along the path does it break?</button><button type="button" data-q="3" aria-pressed="false" data-i18n="fx.q3.ask">Who is root, and what is blocking?</button><button type="button" data-q="4" aria-pressed="false" data-i18n="fx.q4.ask">Is this port out of headroom?</button><button type="button" data-q="5" aria-pressed="false" data-i18n="fx.q5.ask">Why did that call not connect?</button><button type="button" data-q="6" aria-pressed="false" data-i18n="fx.q6.ask">Is the SIP trunk carrying calls?</button><button type="button" data-q="7" aria-pressed="false" data-i18n="fx.q7.ask">Which phone is offline?</button></div>
+      <div class="fx-main"><div class="fx-panel on" data-panel="1"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-transceivers.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: transceiver health with receive and transmit light levels and a verdict"></div></figure><div class="fx-why"><p data-aud="ent" data-i18n="fx.q1.ent">Light levels and copper errors with a verdict in plain language, so the engineer leaves with the right spare.</p><p data-aud="msp" data-i18n="fx.q1.msp">Light levels and copper errors with a verdict in plain language, so you send one technician with the right part, once.</p><p data-aud="isp" data-i18n="fx.q1.isp">Light levels on every optic against the module’s limits and the far end, with the loss on each strand and a verdict in plain language.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q1.name">Fiber and copper health</strong></p></div><div class="fx-panel" data-panel="2"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-ipsla-collector.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: IP SLA path from a collector through a switch and firewall to an application server"></div></figure><div class="fx-why"><p data-aud="ent" data-i18n="fx.q2.ent">IP SLA from inside the site or from the cloud shows which leg is slow, through your own switches and firewalls to the application.</p><p data-aud="msp" data-i18n="fx.q2.msp">Show a customer where the fault sits along the path, with round trip and loss on every leg, from inside their site or from the cloud.</p><p data-aud="isp" data-i18n="fx.q2.isp">Round trip, loss and uptime on each leg, from the cloud or from a collector, including whether a slow hop is slow to forward or only slow to reply.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q2.name">The path, hop by hop</strong></p></div><div class="fx-panel" data-panel="3"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-stp.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: spanning tree topology with the elected root bridge and its links"></div></figure><div class="fx-why"><p data-aud="ent" data-i18n="fx.q3.ent">Which bridge is root, which ports are blocking and when the tree last reconverged, drawn closet by closet.</p><p data-aud="msp" data-i18n="fx.q3.msp">Walk into a network you did not build and see its spanning tree drawn closet by closet, with link errors on every bridge.</p><p data-aud="isp" data-i18n="fx.q3.isp">Which bridge is root, which ports are blocking and when the tree last reconverged, with link errors shown on every bridge.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q3.name">Spanning tree</strong></p></div><div class="fx-panel" data-panel="4"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-bandwidth.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: bandwidth utilization for a switch port, with throughput and utilization graphs"></div></figure><div class="fx-why"><p data-aud="ent" data-i18n="fx.q4.ent">Port utilization against speed, with CPU, memory, temperature and PoE over time and an alert rule one click away.</p><p data-aud="msp" data-i18n="fx.q4.msp">Port utilization and device resources over time: the evidence for the upgrade conversation with a customer.</p><p data-aud="isp" data-i18n="fx.q4.isp">Throughput and utilization of any port against its speed, with a threshold line where it matters and an alert rule one click away.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q4.name">Bandwidth and device resources</strong></p></div><div class="fx-panel" data-panel="5"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-call.webp" width="1600" height="924" loading="lazy" style="height:auto" alt="Guardare console: call details with the call path from caller to auto attendant and a timeline"></div></figure><div class="fx-why"><p data-aud="ent isp" data-i18n="fx.q5.ent">Open one call and follow it from the caller through the SIP trunk and the phone system to the auto attendant and the phones, with its start, answer and end times and a quality score.</p><p data-aud="msp" data-i18n="fx.q5.msp">When a customer says a call never rang, open that call and follow it from the trunk to the auto attendant to the phones, with its times and a quality score.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q5.name">Voice dashboard, call details</strong></p></div><div class="fx-panel" data-panel="6"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-trunks.webp" width="1600" height="923" loading="lazy" style="height:auto" alt="Guardare console: trunk monitoring with calls per hour and recent calls on a SIP trunk"></div></figure><div class="fx-why"><p data-aud="ent isp" data-i18n="fx.q6.ent">Channels in use against the trunk’s limit, calls answered, missed and failed hour by hour, and every call the trunk carried.</p><p data-aud="msp" data-i18n="fx.q6.msp">Channels in use against each trunk’s limit, failed calls hour by hour and every call the trunk carried, so you see a trunk problem before the customer reports it.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q6.name">Trunk monitoring</strong></p></div><div class="fx-panel" data-panel="7"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-devices.webp" width="1600" height="924" loading="lazy" style="height:auto" alt="Guardare console: voice devices list with status, registration and extension, and a phone detail panel"></div></figure><div class="fx-why"><p data-aud="ent isp" data-i18n="fx.q7.ent">Every phone and voice device with its status, SIP registration, extension and model, and an alert rule one click away.</p><p data-aud="msp" data-i18n="fx.q7.msp">Every phone and voice device at a customer with its status, SIP registration, extension and model, and an alert rule one click away.</p></div><p class="fx-where"><span data-i18n="fx.where">In the console:</span> <strong data-i18n="fx.q7.name">Voice devices</strong></p></div></div>
     </div>
   </div>
 </section>
-<section id="reachability">
+<section id="demo" class="fx mist">
   <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">raggiungere — to reach</div>
-      <h2 data-i18n="ft.reach.h2">See the path, not only the outage.</h2>
-    </div>
-    <div class="feats c3">
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-uptime.webp" width="1600" height="910" loading="lazy" style="height:auto" alt="Guardare console: Internet uptime monitor with response time, uptime by period and outage events"></div>
-        <figcaption><h3 data-i18n="ft.up.h">Internet uptime</h3><p data-i18n="ft.up.p">Checks from the Internet against each site, with response time, uptime by period, and every outage on record. When a site goes down, the ITSM integration is notified and a ticket opens. Existing UptimeRobot monitors can be imported.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-ipsla-cloud.webp" width="1600" height="905" loading="lazy" style="height:auto" alt="Guardare console: IP SLA path from Guardare Cloud to a target, hop by hop"></div>
-        <figcaption><h3 data-i18n="ft.slac.h">IP SLA from the cloud</h3><p data-i18n="ft.slac.p">The path from Guardare Cloud to any target, hop by hop: round trip, loss, and uptime on each leg, including whether a slow hop is slow to forward or only slow to reply.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-ipsla-collector.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: IP SLA path from a collector through a switch and firewall to an application server"></div>
-        <figcaption><h3 data-i18n="ft.slal.h">IP SLA from the collector</h3><p data-i18n="ft.slal.p">The same view from inside the site, over ICMP or TCP, through your own switches and firewalls to the application that matters. Set thresholds and alert on the path.</p></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-<section id="events" class="mist">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">gli eventi — the events</div>
-      <h2 data-i18n="ft.ev.h2">Every log line, without the noise.</h2>
-    </div>
-    <figure class="shot diagram">
-        <div class="shot-frame"><img src="/img/arch-event.webp" width="2000" height="1125" loading="lazy" style="height:auto" alt="Diagram: the life of an event in six steps, from a failed switch uplink through collection, rule match and escalation to on-call notification, an ITSM ticket, and automatic clearing"></div>
-        <figcaption data-i18n="ft.ev.cap">The life of an event, from a failed link to a resolved ticket.</figcaption>
-      </figure>
-    <div class="feat-row">
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-events.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: event ingestion with parsed syslog lines and severity counts"></div>
-      </figure>
-      <div class="feat-text">
-        <h3 data-i18n="ft.ing.h">Event ingestion</h3>
-        <p data-i18n="ft.ing.p">Every syslog line your devices send is parsed into fields and kept searchable. Spikes are flagged, repetitive lines can be tuned out, and any line can become a rule that raises an incident.</p>
-        <h3 data-i18n="ft.mw.h">Maintenance windows</h3>
-        <p data-i18n="ft.mw.p">Schedule a maintenance window in Guardare and it carries through to the ITSM integration, so planned work does not page on-call.</p>
-        <h3 data-i18n="ft.inc.h">Incidents and rulesets</h3>
-        <p data-i18n="ft.inc.p">Open incidents, the rulesets that raise them, and silenced devices are managed in the same console.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="security">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">la sicurezza fisica — physical security</div>
-      <h2 data-i18n="ft.sec.h2">Cameras, recorders, and doors under the same watch.</h2>
-    </div>
-    <div class="feats c2">
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-recorders.webp?v=2" width="1600" height="926" loading="lazy" style="height:auto" alt="Guardare console: video recorder with storage, retention and drive health"></div>
-        <figcaption><h3 data-i18n="ft.nvr.h">Video recorders</h3><p data-i18n="ft.nvr.p">CPU, temperature, storage, retention, and drive health for each recorder, with how much footage is recorded per day and how long it is kept.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-cameras.webp" width="1600" height="907" loading="lazy" style="height:auto" alt="Guardare console: camera list with recording state and detail for one camera"></div>
-        <figcaption><h3 data-i18n="ft.cam.h">Cameras</h3><p data-i18n="ft.cam.p">Every camera as its recorder reports it: connection, recording state, stream, footage per day, and retention, with history for each camera.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-access-servers.webp" width="1600" height="925" loading="lazy" style="height:auto" alt="Guardare console: access-control server with CPU, temperature, memory and storage, drive bays, and door, hub and reader counts"></div>
-        <figcaption><h3 data-i18n="ft.axs.h">Access control servers</h3><p data-i18n="ft.axs.p">Each access-control server: CPU, temperature, memory, and storage, drive health bay by bay, and the doors, hubs, and readers it runs.</p></figcaption>
-      </figure>
-      <figure class="shot feat">
-        <div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-access.webp?v=2" width="1600" height="924" loading="lazy" style="height:auto" alt="Guardare console: access doors list with a door hub panel showing door, lock, exit button and reader status"></div>
-        <figcaption><h3 data-i18n="ft.acc.h">Access control</h3><p data-i18n="ft.acc.p">Every door as its hub reports it: open or closed, locked or unlocked, the exit button, and the emergency inputs, with the hub’s wiring and readers drawn out. Any event can become a rule.</p></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-<section id="more" class="mist">
-  <div class="container">
-    <div class="section-head">
-      <div class="eyebrow">e inoltre — and more</div>
-      <h2 data-i18n="ft.more.h2">Also in the console.</h2>
-    </div>
-    <div class="grid cols-3">
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0"/><path d="M5.5 12.5a10 10 0 0 1 13 0"/><path d="M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg></div>
-        <h3 data-i18n="ft.wifi.h">Wireless</h3>
-        <p data-i18n="ft.wifi.p">Wireless networks monitored in the same console as the wired network.</p>
-      </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg></div>
-        <h3 data-i18n="ft.route.h">Routing map</h3>
-        <p data-i18n="ft.route.p">Routing shown as a map of the network.</p>
-      </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M8 6h2M8 12h2M8 18h2"/></svg></div>
-        <h3 data-i18n="ft.rack.h">Rack management</h3>
-        <p data-i18n="ft.rack.p">Racks and the equipment in them, recorded alongside the devices Guardare monitors.</p>
-      </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z"/></svg></div>
-        <h3 data-i18n="ft.power.h">Power devices</h3>
-        <p data-i18n="ft.power.p">Smart power devices monitored with the rest of the site.</p>
-      </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M17 11l1.8 1.8L22 9.5"/></svg></div>
-        <h3 data-i18n="ft.rbac.h">Tenants, roles, and audit</h3>
-        <p data-i18n="ft.rbac.p">Multi-tenant by design, with six roles enforced on every request, two-step sign-in, and an audit log.</p>
-      </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-        <h3 data-i18n="ft.lang.h">Six languages</h3>
-        <p data-i18n="ft.lang.p">The console runs in English, Italian, French, Spanish, Portuguese, and Japanese, in a light or dark theme.</p>
-      </div>
-    </div>
-    <p class="center" style="margin-top:34px"><a href="/architecture#core" data-i18n="ft.corelink">See how the collectors themselves are managed →</a></p>
-  </div>
-</section>
-<section id="demo">
-  <div class="container">
-    <div class="section-head" style="margin-bottom:0">
-      <div class="eyebrow">parliamo — let's talk</div>
-      <h2 data-i18n="ft.cta.h2">See it on your own network.</h2>
-      <p class="center" style="margin-top:30px"><a class="pill" style="background:var(--teal-bright);border-color:var(--teal-bright)" href="/#contact" data-i18n="hero.cta1">Book a demo</a></p>
-    </div>
+    <h2 class="fx-big" data-i18n="fx.money.h2">The software is free. The help is optional.</h2>
+    <div class="fx-intro wide"><p data-aud="ent" data-i18n="fx.money.ent">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so coverage is never rationed by the bill. Support subscriptions, professional services and sponsored development come from VistaTech, the team that writes the platform.</p><p data-aud="msp" data-i18n="fx.money.msp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so each tenant you add costs you nothing in licensing. Support subscriptions, professional services and sponsored development come from VistaTech, which can also host Guardare Cloud for you.</p><p data-aud="isp" data-i18n="fx.money.isp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so the bill does not grow with the footprint. Support comes from VistaTech, with round-the-clock response and an agreement written around your footprint.</p></div>
+    <p class="fx-cta"><a class="pill" style="background:var(--teal-bright);border-color:var(--teal-bright)" href="/#contact" data-i18n="hero.cta1">Book a demo</a> <a class="fx-ghost" href="/support" data-i18n="fx.money.support">See support subscriptions</a></p>
   </div>
 </section>
 
@@ -225,7 +141,28 @@
     <p class="legal">© 2024–2026 VistaTech, Inc. · guardare [gwar-da-re] · un verbo italiano — to monitor · to watch · to observe</p>
   </div>
 </footer>
+<script>
+(function(){
+  var KEY='guardare_audience',ok={ent:1,msp:1,isp:1};
+  function set(a,save){
+    if(!ok[a])return;
+    document.body.setAttribute('data-audience',a);
+    [].forEach.call(document.querySelectorAll('.aud-switch button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-audience')===a?'true':'false');});
+    if(save){try{localStorage.setItem(KEY,a);}catch(e){}}
+  }
+  var a=new URLSearchParams(location.search).get('for');
+  if(!ok[a]){try{a=localStorage.getItem(KEY);}catch(e){a=null;}}
+  if(ok[a])set(a,false);
+  [].forEach.call(document.querySelectorAll('.aud-switch button'),function(b){b.addEventListener('click',function(){set(b.getAttribute('data-audience'),true);});});
+  var qs=[].slice.call(document.querySelectorAll('.fx-q button'));
+  qs.forEach(function(b){b.addEventListener('click',function(){
+    var n=b.getAttribute('data-q');
+    qs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    [].forEach.call(document.querySelectorAll('.fx-panel'),function(p){p.classList.toggle('on',p.getAttribute('data-panel')===n);});
+  });});
+})();
+</script>
 <script src="/site.js?v=20261129b"></script>
-<script src="/i18n.js?v=20261205b"></script>
+<script src="/i18n.js?v=20261205c"></script>
 </body>
 </html>
