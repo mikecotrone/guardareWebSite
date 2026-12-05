@@ -452,8 +452,7 @@
       'arch.canto.req': "Request a Canto",
       'arch.canto.note': "Cantos ship with the platform. The community decides what's next.",
       'footer.brand': "Guardare is a brand of VistaTech, Inc.",
-      'sup.plans.65': "Unlimited",
-      'f.zero.p.eur': "Competing platforms charge €19–22 per device, per month — a huge meter that runs as you grow. The entire platform goes open source in 2027: free to run, at any scale."
+      'sup.plans.65': "Unlimited"
     },
 
     it: {
@@ -899,8 +898,7 @@
       'sup.plans.65': "Illimitati",
       'arch.canto.req': "Richiedi un Canto",
       'arch.canto.note': "I Canto sono inclusi nella piattaforma. È la community a decidere i prossimi.",
-      'footer.brand': "Guardare è un marchio di VistaTech, Inc.",
-      'f.zero.p.eur': "Le piattaforme concorrenti chiedono 19–22 € per dispositivo al mese: un contatore enorme che cresce con te. L’intera piattaforma diventa open source nel 2027: gratuita da eseguire, a qualsiasi scala."
+      'footer.brand': "Guardare è un marchio di VistaTech, Inc."
     },
 
     pt: {
@@ -1346,8 +1344,7 @@
       'cld.faq.8': "Você passa para o próximo plano, e a parte não utilizada do período vigente é creditada.",
       'arch.canto.req': "Solicitar um Canto",
       'arch.canto.note': "Os Cantos acompanham a plataforma. A comunidade decide os próximos.",
-      'footer.brand': "Guardare é uma marca da VistaTech, Inc.",
-      'f.zero.p.eur': "Plataformas concorrentes cobram 19–22 € por dispositivo, por mês — um medidor enorme que cresce com você. Toda a plataforma se torna open source em 2027: livre para usar, em qualquer escala."
+      'footer.brand': "Guardare é uma marca da VistaTech, Inc."
     },
 
     fr: {
@@ -1793,8 +1790,7 @@
       'cld.faq.8': "Vous passez à l’offre suivante, et la partie non utilisée de la période en cours est créditée.",
       'arch.canto.req': "Demander un Canto",
       'arch.canto.note': "Les Cantos sont livrés avec la plateforme. La communauté décide des suivants.",
-      'footer.brand': "Guardare est une marque de VistaTech, Inc.",
-      'f.zero.p.eur': "Les plateformes concurrentes facturent 19 à 22 € par équipement et par mois — un compteur énorme qui grimpe à mesure que vous grandissez. Toute la plateforme devient open source en 2027 : libre d’utilisation, à n’importe quelle échelle."
+      'footer.brand': "Guardare est une marque de VistaTech, Inc."
     },
 
     es: {
@@ -2240,8 +2236,7 @@
       'cld.faq.8': "Pasas al siguiente plan, y se abona la parte no utilizada del periodo en curso.",
       'arch.canto.req': "Solicita un Canto",
       'arch.canto.note': "Los Cantos se incluyen con la plataforma. La comunidad decide los siguientes.",
-      'footer.brand': "Guardare es una marca de VistaTech, Inc.",
-      'f.zero.p.eur': "Las plataformas de la competencia cobran 19–22 € por dispositivo al mes: un contador enorme que crece contigo. Toda la plataforma pasa a ser open source en 2027: libre de ejecutar, a cualquier escala."
+      'footer.brand': "Guardare es una marca de VistaTech, Inc."
     }
   };
 
@@ -2256,40 +2251,12 @@
     return LANGS.indexOf(nav) > -1 ? nav : 'en';
   }
 
-  /* Currency by country, independent of language: visitors in euro-area
-     countries see the '<key>.eur' variant of a string when one exists;
-     everyone else sees the USD original. Country is read from the browser
-     time zone, then the locale region. ?currency=eur|usd overrides. */
-  var EURO_TZ = ['Europe/Vienna', 'Europe/Brussels', 'Europe/Sofia', 'Europe/Zagreb', 'Asia/Nicosia', 'Asia/Famagusta',
-    'Europe/Nicosia', 'Europe/Tallinn', 'Europe/Helsinki', 'Europe/Mariehamn', 'Europe/Paris', 'Europe/Berlin',
-    'Europe/Busingen', 'Europe/Athens', 'Europe/Dublin', 'Europe/Rome', 'Europe/Riga', 'Europe/Vilnius',
-    'Europe/Luxembourg', 'Europe/Malta', 'Europe/Amsterdam', 'Europe/Lisbon', 'Atlantic/Madeira', 'Atlantic/Azores',
-    'Europe/Bratislava', 'Europe/Ljubljana', 'Europe/Madrid', 'Africa/Ceuta', 'Atlantic/Canary', 'Europe/Andorra',
-    'Europe/Monaco', 'Europe/San_Marino', 'Europe/Vatican', 'Europe/Podgorica', 'America/Guadeloupe',
-    'America/Martinique', 'America/Cayenne', 'Indian/Reunion', 'Indian/Mayotte'];
-  var EURO_CC = ['AT', 'BE', 'BG', 'HR', 'CY', 'EE', 'FI', 'FR', 'DE', 'GR', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
-    'PT', 'SK', 'SI', 'ES', 'AD', 'MC', 'SM', 'VA', 'ME', 'XK'];
-
-  function isEuro() {
-    var q = new URLSearchParams(location.search).get('currency');
-    if (q === 'eur') return true;
-    if (q === 'usd') return false;
-    try {
-      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      if (tz) return EURO_TZ.indexOf(tz) > -1;
-    } catch (e) {}
-    var m = /[-_]([A-Za-z]{2})\b/.exec(navigator.language || '');
-    return !!m && EURO_CC.indexOf(m[1].toUpperCase()) > -1;
-  }
-
   function apply(lang) {
     var dict = T[lang] || T.en;
-    var eur = isEuro();
     document.documentElement.setAttribute('lang', lang);
     if (dict['meta.title'] && /^\/(index\.html)?$/.test(location.pathname)) document.title = dict['meta.title'];
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var key = el.getAttribute('data-i18n');
-      if (eur && (dict[key + '.eur'] != null || T.en[key + '.eur'] != null)) key += '.eur';
       if (dict[key] != null) el.textContent = dict[key];
       else if (T.en[key] != null) el.textContent = T.en[key];
     });
