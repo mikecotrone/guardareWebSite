@@ -546,7 +546,9 @@
       'fx.q8.ask': "Should a bad call open an incident?",
       'fx.q8.name': "Rules from a call",
       'fx.q8.ent': "Make a rule straight from a call: poor call quality, a call from a particular number or an unanswered call can each open an incident.",
-      'fx.q8.msp': "Make a rule straight from a customer’s call: poor call quality, a call from a particular number or an unanswered call can each open an incident."
+      'fx.q8.msp': "Make a rule straight from a customer’s call: poor call quality, a call from a particular number or an unanswered call can each open an incident.",
+      'int.c7.h': "Single sign-on",
+      'int.c7.p': "Sign in to the console with Google or Microsoft through OpenID Connect, so access follows the accounts your team already uses."
     },
 
     it: {
@@ -1086,7 +1088,9 @@
       'fx.q8.ask': "Una chiamata scadente deve aprire un incidente?",
       'fx.q8.name': "Regole da una chiamata",
       'fx.q8.ent': "Crea una regola direttamente da una chiamata: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente.",
-      'fx.q8.msp': "Crea una regola direttamente dalla chiamata di un cliente: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente."
+      'fx.q8.msp': "Crea una regola direttamente dalla chiamata di un cliente: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente.",
+      'int.c7.h': "Single sign-on",
+      'int.c7.p': "Accedi alla console con Google o Microsoft tramite OpenID Connect, così l’accesso segue gli account che il tuo team usa già."
     },
 
     pt: {
@@ -1626,7 +1630,9 @@
       'fx.q8.ask': "Uma chamada ruim deve abrir um incidente?",
       'fx.q8.name': "Regras a partir de uma chamada",
       'fx.q8.ent': "Crie uma regra diretamente a partir de uma chamada: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente.",
-      'fx.q8.msp': "Crie uma regra diretamente a partir da chamada de um cliente: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente."
+      'fx.q8.msp': "Crie uma regra diretamente a partir da chamada de um cliente: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente.",
+      'int.c7.h': "Login único (SSO)",
+      'int.c7.p': "Entre no console com Google ou Microsoft via OpenID Connect, e o acesso acompanha as contas que a sua equipe já usa."
     },
 
     fr: {
@@ -2166,7 +2172,9 @@
       'fx.q8.ask': "Un mauvais appel doit-il ouvrir un incident ?",
       'fx.q8.name': "Règles à partir d’un appel",
       'fx.q8.ent': "Créez une règle directement depuis un appel : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident.",
-      'fx.q8.msp': "Créez une règle directement depuis l’appel d’un client : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident."
+      'fx.q8.msp': "Créez une règle directement depuis l’appel d’un client : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident.",
+      'int.c7.h': "Authentification unique (SSO)",
+      'int.c7.p': "Connectez-vous à la console avec Google ou Microsoft via OpenID Connect : l’accès suit les comptes que votre équipe utilise déjà."
     },
 
     es: {
@@ -2706,7 +2714,9 @@
       'fx.q8.ask': "¿Debe una mala llamada abrir un incidente?",
       'fx.q8.name': "Reglas a partir de una llamada",
       'fx.q8.ent': "Crea una regla directamente desde una llamada: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente.",
-      'fx.q8.msp': "Crea una regla directamente desde la llamada de un cliente: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente."
+      'fx.q8.msp': "Crea una regla directamente desde la llamada de un cliente: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente.",
+      'int.c7.h': "Inicio de sesión único (SSO)",
+      'int.c7.p': "Inicia sesión en la consola con Google o Microsoft mediante OpenID Connect, para que el acceso siga las cuentas que tu equipo ya usa."
     }
   };
 
