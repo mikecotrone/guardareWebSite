@@ -542,7 +542,11 @@
       'fx.power.ups.h': "UPS",
       'fx.power.ups.p': "Whether it is on utility or battery, its load, battery charge and remaining runtime, with a day of history and an alert rule one click away.",
       'fx.power.pdu.h': "Power distribution",
-      'fx.power.pdu.p': "Total draw against the unit’s budget and the watts and amps on every outlet, so you know what each device is pulling."
+      'fx.power.pdu.p': "Total draw against the unit’s budget and the watts and amps on every outlet, so you know what each device is pulling.",
+      'fx.q8.ask': "Should a bad call open an incident?",
+      'fx.q8.name': "Rules from a call",
+      'fx.q8.ent': "Make a rule straight from a call: poor call quality, a call from a particular number or an unanswered call can each open an incident.",
+      'fx.q8.msp': "Make a rule straight from a customer’s call: poor call quality, a call from a particular number or an unanswered call can each open an incident."
     },
 
     it: {
@@ -1078,7 +1082,11 @@
       'fx.power.ups.h': "UPS",
       'fx.power.ups.p': "Se è su rete o su batteria, il carico, la carica della batteria e l’autonomia residua, con lo storico di un giorno e una regola di alert a un clic.",
       'fx.power.pdu.h': "Distribuzione dell’alimentazione",
-      'fx.power.pdu.p': "Assorbimento totale rispetto al budget dell’unità e watt e ampere di ogni presa, così sai quanto assorbe ogni dispositivo."
+      'fx.power.pdu.p': "Assorbimento totale rispetto al budget dell’unità e watt e ampere di ogni presa, così sai quanto assorbe ogni dispositivo.",
+      'fx.q8.ask': "Una chiamata scadente deve aprire un incidente?",
+      'fx.q8.name': "Regole da una chiamata",
+      'fx.q8.ent': "Crea una regola direttamente da una chiamata: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente.",
+      'fx.q8.msp': "Crea una regola direttamente dalla chiamata di un cliente: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente."
     },
 
     pt: {
@@ -1614,7 +1622,11 @@
       'fx.power.ups.h': "No-break (UPS)",
       'fx.power.ups.p': "Se está na rede elétrica ou na bateria, a carga, a carga da bateria e a autonomia restante, com um dia de histórico e uma regra de alerta a um clique.",
       'fx.power.pdu.h': "Distribuição de energia",
-      'fx.power.pdu.p': "Consumo total em relação ao limite da unidade e os watts e ampères de cada tomada, para você saber quanto cada dispositivo consome."
+      'fx.power.pdu.p': "Consumo total em relação ao limite da unidade e os watts e ampères de cada tomada, para você saber quanto cada dispositivo consome.",
+      'fx.q8.ask': "Uma chamada ruim deve abrir um incidente?",
+      'fx.q8.name': "Regras a partir de uma chamada",
+      'fx.q8.ent': "Crie uma regra diretamente a partir de uma chamada: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente.",
+      'fx.q8.msp': "Crie uma regra diretamente a partir da chamada de um cliente: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente."
     },
 
     fr: {
@@ -2150,7 +2162,11 @@
       'fx.power.ups.h': "Onduleur",
       'fx.power.ups.p': "S’il est sur secteur ou sur batterie, sa charge, le niveau de la batterie et l’autonomie restante, avec une journée d’historique et une règle d’alerte à un clic.",
       'fx.power.pdu.h': "Distribution électrique",
-      'fx.power.pdu.p': "Consommation totale par rapport au budget de l’unité, et les watts et ampères de chaque prise, pour savoir ce que consomme chaque équipement."
+      'fx.power.pdu.p': "Consommation totale par rapport au budget de l’unité, et les watts et ampères de chaque prise, pour savoir ce que consomme chaque équipement.",
+      'fx.q8.ask': "Un mauvais appel doit-il ouvrir un incident ?",
+      'fx.q8.name': "Règles à partir d’un appel",
+      'fx.q8.ent': "Créez une règle directement depuis un appel : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident.",
+      'fx.q8.msp': "Créez une règle directement depuis l’appel d’un client : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident."
     },
 
     es: {
@@ -2686,7 +2702,11 @@
       'fx.power.ups.h': "SAI",
       'fx.power.ups.p': "Si está en red eléctrica o en batería, su carga, la carga de la batería y la autonomía restante, con un día de histórico y una regla de alerta a un clic.",
       'fx.power.pdu.h': "Distribución de energía",
-      'fx.power.pdu.p': "Consumo total frente al presupuesto de la unidad y los vatios y amperios de cada toma, para saber cuánto consume cada dispositivo."
+      'fx.power.pdu.p': "Consumo total frente al presupuesto de la unidad y los vatios y amperios de cada toma, para saber cuánto consume cada dispositivo.",
+      'fx.q8.ask': "¿Debe una mala llamada abrir un incidente?",
+      'fx.q8.name': "Reglas a partir de una llamada",
+      'fx.q8.ent': "Crea una regla directamente desde una llamada: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente.",
+      'fx.q8.msp': "Crea una regla directamente desde la llamada de un cliente: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente."
     }
   };
 
