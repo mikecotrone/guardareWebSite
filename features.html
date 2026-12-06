@@ -56,6 +56,12 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 .fx-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
 .fx-pair h3{margin:18px 0 0;font-size:1.1rem;font-weight:600}
 .fx-pair p{margin:6px 0 0;line-height:1.65;opacity:.86}
+.fx-also{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px}
+.fx-also h3{margin:0;padding-top:16px;border-top:1px solid var(--line);font-size:1.1rem;font-weight:600}
+.fx-also p{margin:6px 0 0;line-height:1.65;opacity:.86}
+.fx-more-link{margin:30px 0 0}
+.fx-more-link a{color:var(--teal);font-weight:600}
+@media (max-width:980px){.fx-also{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fx-panel{display:none}
 .fx-panel.on{display:block}
 .fx-why p{margin:24px 0 0;font-size:1.2rem;font-weight:600;line-height:1.55;max-width:52ch}
@@ -63,7 +69,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 .fx-cta{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .fx-ghost{display:inline-block;padding:13px 30px;border-radius:999px;border:1.5px solid var(--teal);color:var(--teal);font-weight:600;font-size:.98rem}
 .fx-ghost:hover{background:var(--teal);color:#fff}
-@media (max-width:720px){.fx-pair{grid-template-columns:1fr}.fx{padding:52px 0}.fx-lead p{font-size:1.25rem}.aud-switch{border-radius:22px}.aud-switch button{flex:1 1 100%}}
+@media (max-width:720px){.fx-also{grid-template-columns:1fr}.fx-pair{grid-template-columns:1fr}.fx{padding:52px 0}.fx-lead p{font-size:1.25rem}.aud-switch{border-radius:22px}.aud-switch button{flex:1 1 100%}}
 </style>
 </head>
 <body data-audience="ent">
@@ -140,7 +146,19 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="demo" class="fx">
+<section id="more" class="fx">
+  <div class="container">
+    <h2 data-i18n="ft.more.h2">Also in the console.</h2>
+    <div class="fx-also">
+      <div><h3 data-i18n="ft.wifi.h">Wireless</h3><p data-i18n="ft.wifi.p">Wireless networks monitored in the same console as the wired network.</p></div>
+      <div><h3 data-i18n="ft.route.h">Routing map</h3><p data-i18n="ft.route.p">Routing shown as a map of the network.</p></div>
+      <div><h3 data-i18n="ft.rack.h">Rack management</h3><p data-i18n="ft.rack.p">Racks and the equipment in them, recorded alongside the devices Guardare monitors.</p></div>
+      <div><h3 data-i18n="ft.lang.h">Six languages</h3><p data-i18n="ft.lang.p">The console runs in English, Italian, French, Spanish, Portuguese, and Japanese, in a light or dark theme.</p></div>
+    </div>
+    <p class="fx-more-link"><a href="/architecture#core" data-i18n="ft.corelink">See how the collectors themselves are managed →</a></p>
+  </div>
+</section>
+<section id="demo" class="fx mist">
   <div class="container">
     <h2 class="fx-big" data-i18n="fx.money.h2">The software is free. The help is optional.</h2>
     <div class="fx-intro wide"><p data-aud="ent" data-i18n="fx.money.ent">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so coverage is never rationed by the bill. Support subscriptions, professional services and sponsored development come from VistaTech, the team that writes the platform.</p><p data-aud="msp" data-i18n="fx.money.msp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so each tenant you add costs you nothing in licensing. Support subscriptions, professional services and sponsored development come from VistaTech, which can also host Guardare Cloud for you.</p><p data-aud="isp" data-i18n="fx.money.isp">Guardare is planned to release as open source in 2027, with no license fee and no per-device charge, so the bill does not grow with the footprint. Support comes from VistaTech, with round-the-clock response and an agreement written around your footprint.</p></div>
