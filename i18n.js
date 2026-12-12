@@ -10,7 +10,7 @@
 
   var T = {
     en: {
-      'meta.title': 'Guardare — Modern Systems Observability & Alerting',
+      'meta.title': "Guardare — Infrastructure Monitoring for MSPs & Enterprises",
       'nav.home': 'Home', 'nav.platform': 'Platform', 'nav.story': 'Story',
       'nav.releases': 'Releases', 'nav.community': 'Community', 'nav.contact': 'Contact',
       'hero.eyebrow': 'guardare [gwar-da-re] · un verbo italiano — to monitor · to watch · to observe',
@@ -569,7 +569,7 @@
     },
 
     it: {
-      'meta.title': 'Guardare — Osservabilità e alerting moderni dei sistemi',
+      'meta.title': "Guardare — Monitoraggio dell'infrastruttura per MSP e aziende",
       'nav.home': 'Home', 'nav.platform': 'Piattaforma', 'nav.story': 'Storia',
       'nav.releases': 'Release', 'nav.community': 'Community', 'nav.contact': 'Contatti',
       'hero.eyebrow': 'guardare [gwar-da-re] · un verbo italiano — monitorare · sorvegliare · osservare',
@@ -1128,7 +1128,7 @@
     },
 
     pt: {
-      'meta.title': 'Guardare — Observabilidade e alertas modernos de sistemas',
+      'meta.title': "Guardare — Monitoramento de infraestrutura para MSPs e empresas",
       'nav.home': 'Início', 'nav.platform': 'Plataforma', 'nav.story': 'História',
       'nav.releases': 'Versões', 'nav.community': 'Comunidade', 'nav.contact': 'Contato',
       'hero.eyebrow': 'guardare [gwar-da-re] · um verbo italiano — monitorar · vigiar · observar',
@@ -1687,7 +1687,7 @@
     },
 
     fr: {
-      'meta.title': 'Guardare — Observabilité et alerting modernes des systèmes',
+      'meta.title': "Guardare — Supervision d'infrastructure pour MSP et entreprises",
       'nav.home': 'Accueil', 'nav.platform': 'Plateforme', 'nav.story': 'Histoire',
       'nav.releases': 'Versions', 'nav.community': 'Communauté', 'nav.contact': 'Contact',
       'hero.eyebrow': 'guardare [gwar-da-re] · un verbe italien — surveiller · observer · veiller',
@@ -2246,7 +2246,7 @@
     },
 
     es: {
-      'meta.title': 'Guardare — Observabilidad y alertas modernas de sistemas',
+      'meta.title': "Guardare — Monitorización de infraestructura para MSP y empresas",
       'nav.home': 'Inicio', 'nav.platform': 'Plataforma', 'nav.story': 'Historia',
       'nav.releases': 'Versiones', 'nav.community': 'Comunidad', 'nav.contact': 'Contacto',
       'hero.eyebrow': 'guardare [gwar-da-re] · un verbo italiano — monitorizar · vigilar · observar',
