@@ -72,3 +72,14 @@ if (plx.length && !rm && matchMedia('(pointer:fine)').matches) {
     });
   });
 })();
+
+/* menu button on phones */
+(function(){
+  var hdr = document.querySelector('header'), btn = document.querySelector('.nav-toggle');
+  if (!hdr || !btn) return;
+  function set(o){ hdr.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); set(!hdr.classList.contains('open')); });
+  hdr.querySelectorAll('.nav > ul a').forEach(function(a){ a.addEventListener('click', function(){ set(false); }); });
+  document.addEventListener('click', function(e){ if (!hdr.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' || e.key === 'Esc') set(false); });
+})();

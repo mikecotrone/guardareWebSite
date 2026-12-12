@@ -188,7 +188,7 @@
   .nav ul a.active{color:var(--teal)}
 
   /* scroll reveal + timeline flow */
-  html.js .card, html.js .section-head, html.js .tl-item{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+  html.js .card, html.js .section-head, html.js .tl-item{transform:translateY(8px);transition:transform .3s ease}
   html.js .card.vis, html.js .section-head.vis, html.js .tl-item.vis{opacity:1;transform:none}
   html.js .timeline::before{transform:scaleY(0);transform-origin:top;transition:transform 1.6s ease .1s}
   html.js .timeline.vis::before{transform:scaleY(1)}
@@ -294,3 +294,21 @@
   .lang-menu a[aria-current="true"]{color:var(--teal)}
 .hero h1{text-wrap:balance}
 @media (max-width: 760px){.hero h1 .ln{display:block}}
+
+/* Product screenshot in the home hero */
+.hero.with-shot{padding:120px 0 0}
+.hero-shot{max-width:1060px;margin:60px auto 0;height:clamp(220px,34vw,440px);overflow:hidden;border-radius:14px 14px 0 0}
+.hero-shot .shot-frame{border-radius:14px 14px 0 0;border-bottom:0;box-shadow:0 -10px 60px rgba(0,0,0,.35)}
+.hero-shot img{display:block;width:100%;height:auto}
+@media (max-width:760px){.hero.with-shot{padding:96px 0 0}.hero-shot{margin-top:44px;height:58vw}}
+/* Menu button on phones and narrow tablets */
+.nav-toggle{display:none}
+@media (max-width:980px){
+  .nav > ul{display:none}
+  .lang-switcher{margin-left:auto}
+  .nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;flex:0 0 auto;width:44px;height:44px;padding:0 11px;background:transparent;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+  .nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px}
+  header.open .nav > ul{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;left:0;right:0;top:100%;margin:0;padding:8px 20px 16px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(0,0,0,.10);overflow:visible}
+  header.open .nav > ul a{display:block;padding:14px 4px;font-size:1.05rem;border-bottom:1px solid var(--line)}
+  header.open .nav > ul li:last-child a{border-bottom:0}
+}
