@@ -548,7 +548,24 @@
       'fx.q8.ent': "Make a rule straight from a call: poor call quality, a call from a particular number or an unanswered call can each open an incident.",
       'fx.q8.msp': "Make a rule straight from a customer’s call: poor call quality, a call from a particular number or an unanswered call can each open an incident.",
       'int.c7.h': "Single sign-on",
-      'int.c7.p': "Sign in to the console with Google or Microsoft through OpenID Connect, so access follows the accounts your team already uses."
+      'int.c7.p': "Sign in to the console with Google or Microsoft through OpenID Connect, so access follows the accounts your team already uses.",
+      'fx.q9.ask': "Who picked up, and how fast?",
+      'fx.q9.name': "Voice dashboard, live call",
+      'fx.q9.ent': "Watch a call while it is still on the line: the menu choice the caller made, which phones rang, who answered and how long it took.",
+      'fx.q9.msp': "Watch a customer’s call while it is still on the line: the menu choice the caller made, which phones rang, who answered and how long it took.",
+      'fx.rep.h2': "Reporting, in plain language",
+      'fx.rep.p': "The Executive Morning Report is a one-sheet summary for a CIO or director: what is open now, what was fixed, and how each location is doing.",
+      'fx.rep.p.msp': "The Executive Morning Report is a one-sheet summary for each customer’s leadership: what is open now, what was fixed, and how each location is doing.",
+      'fx.rep.l1h': "Morning, weekly or monthly.",
+      'fx.rep.l1': "The last 24 hours, 7 days or 30 days, for every location or just one.",
+      'fx.rep.l2h': "A health check by area.",
+      'fx.rep.l2': "Internet, network, security cameras, power and more, each marked healthy or needing attention.",
+      'fx.rep.l3h': "On screen or as a PDF.",
+      'fx.rep.l3': "Open it in the console or download it, with or without the detail pages.",
+      'fx.rep.del.h': "Scheduled delivery",
+      'fx.rep.del.p': "Send it by e-mail every day, on weekdays, weekly or monthly, at the time you set. Recipients do not need a Guardare sign-in, and a quiet morning can skip the e-mail.",
+      'fx.rep.set.h': "What it covers",
+      'fx.rep.set.p': "Choose the areas the report includes: Internet, Wi-Fi, phones, network, security cameras, power and software updates."
     },
 
     it: {
@@ -1090,7 +1107,24 @@
       'fx.q8.ent': "Crea una regola direttamente da una chiamata: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente.",
       'fx.q8.msp': "Crea una regola direttamente dalla chiamata di un cliente: una qualità scadente, una chiamata da un numero specifico o una chiamata senza risposta possono ciascuna aprire un incidente.",
       'int.c7.h': "Single sign-on",
-      'int.c7.p': "Accedi alla console con Google o Microsoft tramite OpenID Connect, così l’accesso segue gli account che il tuo team usa già."
+      'int.c7.p': "Accedi alla console con Google o Microsoft tramite OpenID Connect, così l’accesso segue gli account che il tuo team usa già.",
+      'fx.q9.ask': "Chi ha risposto, e in quanto tempo?",
+      'fx.q9.name': "Dashboard voce, chiamata in corso",
+      'fx.q9.ent': "Segui una chiamata mentre è ancora in linea: la scelta fatta dal chiamante nel menu, quali telefoni hanno squillato, chi ha risposto e in quanto tempo.",
+      'fx.q9.msp': "Segui la chiamata di un cliente mentre è ancora in linea: la scelta fatta dal chiamante nel menu, quali telefoni hanno squillato, chi ha risposto e in quanto tempo.",
+      'fx.rep.h2': "Report, in linguaggio chiaro",
+      'fx.rep.p': "L’Executive Morning Report è un riepilogo di una pagina per un CIO o un direttore: che cosa è aperto ora, che cosa è stato risolto e come sta ogni sede.",
+      'fx.rep.p.msp': "L’Executive Morning Report è un riepilogo di una pagina per la direzione di ogni cliente: che cosa è aperto ora, che cosa è stato risolto e come sta ogni sede.",
+      'fx.rep.l1h': "Mattutino, settimanale o mensile.",
+      'fx.rep.l1': "Le ultime 24 ore, 7 giorni o 30 giorni, per tutte le sedi o per una sola.",
+      'fx.rep.l2h': "Un controllo dello stato per area.",
+      'fx.rep.l2': "Internet, rete, telecamere di sicurezza, alimentazione e altro, ciascuna indicata come in buono stato o da verificare.",
+      'fx.rep.l3h': "A schermo o in PDF.",
+      'fx.rep.l3': "Aprilo nella console o scaricalo, con o senza le pagine di dettaglio.",
+      'fx.rep.del.h': "Invio programmato",
+      'fx.rep.del.p': "Invialo per e-mail ogni giorno, nei giorni feriali, ogni settimana o ogni mese, all’ora che scegli. I destinatari non hanno bisogno di un accesso a Guardare, e in una mattina tranquilla l’e-mail può essere saltata.",
+      'fx.rep.set.h': "Che cosa comprende",
+      'fx.rep.set.p': "Scegli le aree incluse nel report: Internet, Wi-Fi, telefoni, rete, telecamere di sicurezza, alimentazione e aggiornamenti software."
     },
 
     pt: {
@@ -1632,7 +1666,24 @@
       'fx.q8.ent': "Crie uma regra diretamente a partir de uma chamada: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente.",
       'fx.q8.msp': "Crie uma regra diretamente a partir da chamada de um cliente: qualidade ruim, uma chamada de um número específico ou uma chamada não atendida podem, cada uma, abrir um incidente.",
       'int.c7.h': "Login único (SSO)",
-      'int.c7.p': "Entre no console com Google ou Microsoft via OpenID Connect, e o acesso acompanha as contas que a sua equipe já usa."
+      'int.c7.p': "Entre no console com Google ou Microsoft via OpenID Connect, e o acesso acompanha as contas que a sua equipe já usa.",
+      'fx.q9.ask': "Quem atendeu, e em quanto tempo?",
+      'fx.q9.name': "Painel de voz, chamada em andamento",
+      'fx.q9.ent': "Acompanhe uma chamada enquanto ela ainda está na linha: a opção que quem ligou escolheu no menu, quais telefones tocaram, quem atendeu e quanto tempo levou.",
+      'fx.q9.msp': "Acompanhe a chamada de um cliente enquanto ela ainda está na linha: a opção que quem ligou escolheu no menu, quais telefones tocaram, quem atendeu e quanto tempo levou.",
+      'fx.rep.h2': "Relatórios, em linguagem clara",
+      'fx.rep.p': "O Executive Morning Report é um resumo de uma página para um CIO ou diretor: o que está aberto agora, o que foi resolvido e como está cada local.",
+      'fx.rep.p.msp': "O Executive Morning Report é um resumo de uma página para a liderança de cada cliente: o que está aberto agora, o que foi resolvido e como está cada local.",
+      'fx.rep.l1h': "Diário, semanal ou mensal.",
+      'fx.rep.l1': "As últimas 24 horas, 7 dias ou 30 dias, para todos os locais ou apenas um.",
+      'fx.rep.l2h': "Uma verificação de saúde por área.",
+      'fx.rep.l2': "Internet, rede, câmeras de segurança, energia e mais, cada uma marcada como saudável ou precisando de atenção.",
+      'fx.rep.l3h': "Na tela ou em PDF.",
+      'fx.rep.l3': "Abra no console ou baixe, com ou sem as páginas de detalhe.",
+      'fx.rep.del.h': "Entrega agendada",
+      'fx.rep.del.p': "Envie por e-mail todos os dias, nos dias úteis, semanalmente ou mensalmente, no horário que você definir. Os destinatários não precisam de login no Guardare, e em uma manhã tranquila o e-mail pode ser dispensado.",
+      'fx.rep.set.h': "O que ele cobre",
+      'fx.rep.set.p': "Escolha as áreas que o relatório inclui: Internet, Wi-Fi, telefones, rede, câmeras de segurança, energia e atualizações de software."
     },
 
     fr: {
@@ -2174,7 +2225,24 @@
       'fx.q8.ent': "Créez une règle directement depuis un appel : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident.",
       'fx.q8.msp': "Créez une règle directement depuis l’appel d’un client : une mauvaise qualité, un appel provenant d’un numéro précis ou un appel sans réponse peuvent chacun ouvrir un incident.",
       'int.c7.h': "Authentification unique (SSO)",
-      'int.c7.p': "Connectez-vous à la console avec Google ou Microsoft via OpenID Connect : l’accès suit les comptes que votre équipe utilise déjà."
+      'int.c7.p': "Connectez-vous à la console avec Google ou Microsoft via OpenID Connect : l’accès suit les comptes que votre équipe utilise déjà.",
+      'fx.q9.ask': "Qui a décroché, et en combien de temps ?",
+      'fx.q9.name': "Tableau de bord voix, appel en cours",
+      'fx.q9.ent': "Suivez un appel pendant qu’il est encore en ligne : le choix fait par l’appelant dans le menu, les téléphones qui ont sonné, qui a répondu et en combien de temps.",
+      'fx.q9.msp': "Suivez l’appel d’un client pendant qu’il est encore en ligne : le choix fait par l’appelant dans le menu, les téléphones qui ont sonné, qui a répondu et en combien de temps.",
+      'fx.rep.h2': "Des rapports, en langage clair",
+      'fx.rep.p': "L’Executive Morning Report est une synthèse d’une page pour un DSI ou un directeur : ce qui est ouvert maintenant, ce qui a été corrigé et l’état de chaque site.",
+      'fx.rep.p.msp': "L’Executive Morning Report est une synthèse d’une page pour la direction de chaque client : ce qui est ouvert maintenant, ce qui a été corrigé et l’état de chaque site.",
+      'fx.rep.l1h': "Quotidien, hebdomadaire ou mensuel.",
+      'fx.rep.l1': "Les dernières 24 heures, 7 jours ou 30 jours, pour tous les sites ou pour un seul.",
+      'fx.rep.l2h': "Un bilan de santé par domaine.",
+      'fx.rep.l2': "Internet, réseau, caméras de sécurité, alimentation et plus, chacun indiqué comme sain ou à surveiller.",
+      'fx.rep.l3h': "À l’écran ou en PDF.",
+      'fx.rep.l3': "Ouvrez-le dans la console ou téléchargez-le, avec ou sans les pages de détail.",
+      'fx.rep.del.h': "Envoi planifié",
+      'fx.rep.del.p': "Envoyez-le par e-mail chaque jour, les jours ouvrés, chaque semaine ou chaque mois, à l’heure de votre choix. Les destinataires n’ont pas besoin d’un accès à Guardare, et l’e-mail peut être ignoré les matins sans événement.",
+      'fx.rep.set.h': "Ce qu’il couvre",
+      'fx.rep.set.p': "Choisissez les domaines inclus dans le rapport : Internet, Wi-Fi, téléphones, réseau, caméras de sécurité, alimentation et mises à jour logicielles."
     },
 
     es: {
@@ -2716,7 +2784,24 @@
       'fx.q8.ent': "Crea una regla directamente desde una llamada: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente.",
       'fx.q8.msp': "Crea una regla directamente desde la llamada de un cliente: una mala calidad, una llamada de un número concreto o una llamada sin respuesta pueden abrir cada una un incidente.",
       'int.c7.h': "Inicio de sesión único (SSO)",
-      'int.c7.p': "Inicia sesión en la consola con Google o Microsoft mediante OpenID Connect, para que el acceso siga las cuentas que tu equipo ya usa."
+      'int.c7.p': "Inicia sesión en la consola con Google o Microsoft mediante OpenID Connect, para que el acceso siga las cuentas que tu equipo ya usa.",
+      'fx.q9.ask': "¿Quién contestó y cuánto tardó?",
+      'fx.q9.name': "Panel de voz, llamada en curso",
+      'fx.q9.ent': "Sigue una llamada mientras aún está en línea: la opción que eligió quien llama en el menú, qué teléfonos sonaron, quién contestó y cuánto tardó.",
+      'fx.q9.msp': "Sigue la llamada de un cliente mientras aún está en línea: la opción que eligió quien llama en el menú, qué teléfonos sonaron, quién contestó y cuánto tardó.",
+      'fx.rep.h2': "Informes, en lenguaje claro",
+      'fx.rep.p': "El Executive Morning Report es un resumen de una página para un CIO o un director: qué está abierto ahora, qué se ha resuelto y cómo está cada sitio.",
+      'fx.rep.p.msp': "El Executive Morning Report es un resumen de una página para la dirección de cada cliente: qué está abierto ahora, qué se ha resuelto y cómo está cada sitio.",
+      'fx.rep.l1h': "Diario, semanal o mensual.",
+      'fx.rep.l1': "Las últimas 24 horas, 7 días o 30 días, para todos los sitios o para uno solo.",
+      'fx.rep.l2h': "Una revisión de estado por área.",
+      'fx.rep.l2': "Internet, red, cámaras de seguridad, energía y más, cada una marcada como correcta o que necesita atención.",
+      'fx.rep.l3h': "En pantalla o en PDF.",
+      'fx.rep.l3': "Ábrelo en la consola o descárgalo, con o sin las páginas de detalle.",
+      'fx.rep.del.h': "Entrega programada",
+      'fx.rep.del.p': "Envíalo por correo cada día, entre semana, cada semana o cada mes, a la hora que fijes. Los destinatarios no necesitan iniciar sesión en Guardare, y en una mañana tranquila el correo puede omitirse.",
+      'fx.rep.set.h': "Qué cubre",
+      'fx.rep.set.p': "Elige las áreas que incluye el informe: Internet, Wi-Fi, teléfonos, red, cámaras de seguridad, energía y actualizaciones de software."
     }
   };
 
