@@ -565,7 +565,15 @@
       'fx.rep.del.h': "Scheduled delivery",
       'fx.rep.del.p': "Send it by e-mail every day, on weekdays, weekly or monthly, at the time you set. Recipients do not need a Guardare sign-in, and a quiet morning can skip the e-mail.",
       'fx.rep.set.h': "What it covers",
-      'fx.rep.set.p': "Choose the areas the report includes: Internet, Wi-Fi, phones, network, security cameras, power and software updates."
+      'fx.rep.set.p': "Choose the areas the report includes: Internet, Wi-Fi, phones, network, security cameras, power and software updates.",
+      'fx.snap.h2': "Every customer on one screen",
+      'fx.snap.p': "Customer Snapshot is a live view of every tenant, worst first: who needs attention, what is open, and whether their collectors, devices, cameras and power are answering.",
+      'fx.snap.l1h': "Worst first.",
+      'fx.snap.l1': "Customers with a P1 open sit at the top.",
+      'fx.snap.l2h': "One row per customer.",
+      'fx.snap.l2': "Health, open incidents by priority, collectors, devices, uptime monitors, cameras and power.",
+      'fx.snap.l3h': "One click in.",
+      'fx.snap.l3': "Click a customer to open the console in that customer."
     },
 
     it: {
@@ -1124,7 +1132,15 @@
       'fx.rep.del.h': "Invio programmato",
       'fx.rep.del.p': "Invialo per e-mail ogni giorno, nei giorni feriali, ogni settimana o ogni mese, all’ora che scegli. I destinatari non hanno bisogno di un accesso a Guardare, e in una mattina tranquilla l’e-mail può essere saltata.",
       'fx.rep.set.h': "Che cosa comprende",
-      'fx.rep.set.p': "Scegli le aree incluse nel report: Internet, Wi-Fi, telefoni, rete, telecamere di sicurezza, alimentazione e aggiornamenti software."
+      'fx.rep.set.p': "Scegli le aree incluse nel report: Internet, Wi-Fi, telefoni, rete, telecamere di sicurezza, alimentazione e aggiornamenti software.",
+      'fx.snap.h2': "Tutti i clienti in un’unica schermata",
+      'fx.snap.p': "Customer Snapshot è una vista in tempo reale di ogni tenant, dal più critico: chi ha bisogno di attenzione, che cosa è aperto e se collector, dispositivi, telecamere e alimentazione rispondono.",
+      'fx.snap.l1h': "Dal più critico.",
+      'fx.snap.l1': "I clienti con un P1 aperto sono in cima.",
+      'fx.snap.l2h': "Una riga per cliente.",
+      'fx.snap.l2': "Stato, incidenti aperti per priorità, collector, dispositivi, monitor di uptime, telecamere e alimentazione.",
+      'fx.snap.l3h': "Un clic per entrare.",
+      'fx.snap.l3': "Fai clic su un cliente per aprire la console in quel cliente."
     },
 
     pt: {
@@ -1683,7 +1699,15 @@
       'fx.rep.del.h': "Entrega agendada",
       'fx.rep.del.p': "Envie por e-mail todos os dias, nos dias úteis, semanalmente ou mensalmente, no horário que você definir. Os destinatários não precisam de login no Guardare, e em uma manhã tranquila o e-mail pode ser dispensado.",
       'fx.rep.set.h': "O que ele cobre",
-      'fx.rep.set.p': "Escolha as áreas que o relatório inclui: Internet, Wi-Fi, telefones, rede, câmeras de segurança, energia e atualizações de software."
+      'fx.rep.set.p': "Escolha as áreas que o relatório inclui: Internet, Wi-Fi, telefones, rede, câmeras de segurança, energia e atualizações de software.",
+      'fx.snap.h2': "Todos os clientes em uma única tela",
+      'fx.snap.p': "O Customer Snapshot é uma visão ao vivo de cada tenant, do pior para o melhor: quem precisa de atenção, o que está aberto e se collectors, dispositivos, câmeras e energia estão respondendo.",
+      'fx.snap.l1h': "Os piores primeiro.",
+      'fx.snap.l1': "Os clientes com um P1 aberto ficam no topo.",
+      'fx.snap.l2h': "Uma linha por cliente.",
+      'fx.snap.l2': "Saúde, incidentes abertos por prioridade, collectors, dispositivos, monitores de disponibilidade, câmeras e energia.",
+      'fx.snap.l3h': "Um clique para entrar.",
+      'fx.snap.l3': "Clique em um cliente para abrir o console nesse cliente."
     },
 
     fr: {
@@ -2242,7 +2266,15 @@
       'fx.rep.del.h': "Envoi planifié",
       'fx.rep.del.p': "Envoyez-le par e-mail chaque jour, les jours ouvrés, chaque semaine ou chaque mois, à l’heure de votre choix. Les destinataires n’ont pas besoin d’un accès à Guardare, et l’e-mail peut être ignoré les matins sans événement.",
       'fx.rep.set.h': "Ce qu’il couvre",
-      'fx.rep.set.p': "Choisissez les domaines inclus dans le rapport : Internet, Wi-Fi, téléphones, réseau, caméras de sécurité, alimentation et mises à jour logicielles."
+      'fx.rep.set.p': "Choisissez les domaines inclus dans le rapport : Internet, Wi-Fi, téléphones, réseau, caméras de sécurité, alimentation et mises à jour logicielles.",
+      'fx.snap.h2': "Tous les clients sur un seul écran",
+      'fx.snap.p': "Customer Snapshot est une vue en direct de chaque tenant, du plus critique au plus sain : qui a besoin d’attention, ce qui est ouvert, et si les collectors, les équipements, les caméras et l’alimentation répondent.",
+      'fx.snap.l1h': "Les plus critiques d’abord.",
+      'fx.snap.l1': "Les clients ayant un P1 ouvert sont en tête.",
+      'fx.snap.l2h': "Une ligne par client.",
+      'fx.snap.l2': "État, incidents ouverts par priorité, collectors, équipements, moniteurs de disponibilité, caméras et alimentation.",
+      'fx.snap.l3h': "Un clic pour entrer.",
+      'fx.snap.l3': "Cliquez sur un client pour ouvrir la console sur ce client."
     },
 
     es: {
@@ -2801,7 +2833,15 @@
       'fx.rep.del.h': "Entrega programada",
       'fx.rep.del.p': "Envíalo por correo cada día, entre semana, cada semana o cada mes, a la hora que fijes. Los destinatarios no necesitan iniciar sesión en Guardare, y en una mañana tranquila el correo puede omitirse.",
       'fx.rep.set.h': "Qué cubre",
-      'fx.rep.set.p': "Elige las áreas que incluye el informe: Internet, Wi-Fi, teléfonos, red, cámaras de seguridad, energía y actualizaciones de software."
+      'fx.rep.set.p': "Elige las áreas que incluye el informe: Internet, Wi-Fi, teléfonos, red, cámaras de seguridad, energía y actualizaciones de software.",
+      'fx.snap.h2': "Todos los clientes en una sola pantalla",
+      'fx.snap.p': "Customer Snapshot es una vista en directo de cada tenant, de peor a mejor: quién necesita atención, qué está abierto y si los collectors, los dispositivos, las cámaras y la energía responden.",
+      'fx.snap.l1h': "Los peores primero.",
+      'fx.snap.l1': "Los clientes con un P1 abierto aparecen arriba.",
+      'fx.snap.l2h': "Una fila por cliente.",
+      'fx.snap.l2': "Estado, incidentes abiertos por prioridad, collectors, dispositivos, monitores de disponibilidad, cámaras y energía.",
+      'fx.snap.l3h': "Un clic para entrar.",
+      'fx.snap.l3': "Haz clic en un cliente para abrir la consola en ese cliente."
     }
   };
 
