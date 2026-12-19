@@ -1,5 +1,5 @@
 name: Bug report
-description: Something broken on the site or in a Guardare deployment
+description: Something broken on the site or in a Domani deployment
 title: "[Bug] "
 labels: ["bug", "needs-review"]
 body:
@@ -24,4 +24,4 @@ body:
     id: env
     attributes:
       label: Environment
-      placeholder: "Browser / OS, or Guardare component & version"
+      placeholder: "Browser / OS, or Domani component & version"

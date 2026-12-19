@@ -1,17 +1,17 @@
 name: Feature request
-description: Suggest a feature for the Guardare platform
+description: Suggest a feature for the Domani platform
 title: "[Feature] "
 labels: ["enhancement", "needs-review"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping shape Guardare. The clearer the problem, the faster it ships.
+        Thanks for helping shape Domani. The clearer the problem, the faster it ships.
   - type: textarea
     id: problem
     attributes:
       label: Problem
-      description: What are you trying to do that Guardare doesn't handle today?
+      description: What are you trying to do that Domani doesn't handle today?
       placeholder: "When monitoring ___ I can't ___ ..."
     validations:
       required: true
@@ -19,7 +19,7 @@ body:
     id: proposal
     attributes:
       label: Proposed feature
-      description: What should Guardare do?
+      description: What should Domani do?
     validations:
       required: true
   - type: dropdown
