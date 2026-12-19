@@ -31,6 +31,6 @@ approved, create an `approved` label and change `labels=enhancement` to
 `labels=approved` in community.html's fetch URL.
 
 ## 4. Optional spam shield (recommended once the form is public)
-Cloudflare → Turnstile → create a widget for guardare.io → add the
+Cloudflare → Turnstile → create a widget for domanicloud.com → add the
 TURNSTILE_SECRET secret to the Worker. (The worker already supports it;
 ask Claude to wire the widget into the form when you're ready.)
