@@ -93,6 +93,8 @@
     var(--ink);
     color:#fff;padding:150px 0 160px;text-align:center}
   .hero .eyebrow{color:#9FC2C2}
+  .eyebrow .wordmark{height:.8em;width:auto;vertical-align:-.03em;margin-right:.5em}
+  .hero .eyebrow .wordmark{color:#fff}
   .hero p.sub{max-width:620px;margin:20px auto 38px;color:rgba(255,255,255,.85);font-weight:300;font-size:1.15rem}
   .hero .actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
   .pulse{position:absolute;inset:0;pointer-events:none}
