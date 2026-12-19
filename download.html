@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Download · Domani</title>
-<meta name="description" content="Download DomaniCloud, the self-hosted Domani console. Coming with the 2027 open-source launch.">
+<meta name="description" content="Download DomaniCloud and the Domani collector. Coming with the 2027 open-source launch.">
 <link rel="canonical" href="https://domanicloud.com/download">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Domani">
 <meta property="og:title" content="Download · Domani">
-<meta property="og:description" content="DomaniCloud, the self-hosted Domani console. Download coming at launch.">
+<meta property="og:description" content="DomaniCloud and the Domani collector. Downloads coming at launch.">
 <meta property="og:url" content="https://domanicloud.com/download">
 <meta property="og:image" content="https://domanicloud.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Download · Domani">
-<meta name="twitter:description" content="DomaniCloud, the self-hosted Domani console. Download coming at launch.">
+<meta name="twitter:description" content="DomaniCloud and the Domani collector. Downloads coming at launch.">
 <meta name="twitter:image" content="https://domanicloud.com/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
@@ -61,10 +61,11 @@
   @media (max-width:980px){.steps,.trust{grid-template-columns:1fr}}
   @media (max-width:760px){.dl-grid{grid-template-columns:1fr}.dl-cols{grid-template-columns:1fr;gap:0}.dl-cols .dl-meta{margin-top:22px}.dl-aside{align-items:flex-start}.dl-card{padding:26px 20px}}
   .dl-soon{margin-left:auto}
-  .dl-when{margin:18px 0 26px;padding:14px 18px;background:var(--mist);border-radius:var(--radius-sm);font-size:.93rem}
+  .dl-when{max-width:1040px;margin:28px auto 0;padding:22px 26px;background:var(--mist);border-radius:var(--radius-sm);font-size:.93rem}
   .trust .card{background:var(--mist);box-shadow:none}
   .trust .card .tile{background:#fff}
   @media (max-width:760px){.dl-top{flex-wrap:wrap}.dl-soon{margin-left:0}}
+  .dl-when .dl-actions{justify-content:center;margin-top:18px}
 </style>
 </head>
 <body>
@@ -91,42 +92,53 @@
   <div class="bokeh" aria-hidden="true" data-plx="0.28"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="container">
     <div class="eyebrow">scarica — download</div>
-    <h1>Download DomaniCloud.</h1>
-    <p class="sub">The Domani console, to run on your own server. No license fee and no per-device charge.</p>
+    <h1>Download Domani.</h1>
+    <p class="sub">DomaniCloud for your own server and the collector for your sites. No license fee and no per-device charge.</p>
   </div>
 </section>
 
 <section id="downloads">
   <div class="container">
     <div class="section-head">
-      <div class="eyebrow">la console — the console</div>
-      <h2>DomaniCloud, on your own server.</h2>
-      <p class="lead">The same console we run, free to host yourself. Put it on the public Internet or inside your private network.</p>
+      <div class="eyebrow">due parti — two parts</div>
+      <h2>Pick what you need.</h2>
+      <p class="lead">Domani has two parts. DomaniCloud is the web console. Collectors sit on your network and report to it.</p>
     </div>
-    <div class="dl-grid one">
+    <div class="dl-grid">
       <div class="dl-card">
         <div class="dl-top">
           <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 12l3-3 3 2 4-4"/></svg></div>
-          <div><div class="dl-kicker">Self-hosted</div><h3>DomaniCloud</h3></div>
-          <span class="rel-status dl-soon">Coming soon · Available at launch</span>
+          <div><div class="dl-kicker">On your own server</div><h3>DomaniCloud</h3></div>
         </div>
-        <p>The web console your collectors report to.</p>
+        <p><span class="rel-status">Coming soon · Available at launch</span></p>
+        <p style="margin-top:14px">The web console your collectors report to. Run it on the public Internet or inside your private network.</p>
         <ul class="dl-inc">
           <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>The web console and <strong>incident</strong> workflow</span></li>
           <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Collector configuration, held in one place</span></li>
           <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Internet-side tests and status pages</span></li>
         </ul>
-        <p class="dl-when">The download is not open yet. It arrives with the 2027 open-source launch, and this page will carry the file, its version and its checksum.</p>
-        <div class="dl-actions">
-          <a class="pill" style="background:var(--teal-bright);border-color:var(--teal-bright)" href="/community">Follow the build</a>
-          <a class="more" href="/releases">Release notes →</a>
-          <a class="more" href="/#contact">Contact us →</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-top">
+          <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></div>
+          <div><div class="dl-kicker">On your network</div><h3>Domani Collector</h3></div>
         </div>
+        <p><span class="rel-status">Coming soon · Available at launch</span></p>
+        <p style="margin-top:14px">One collector per site, or one for a group of nearby sites. It gathers from your devices and reports to your console.</p>
+        <ul class="dl-inc">
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>vCollector</strong>, <strong>Normalizer</strong> and <strong>Events Director</strong></span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>HuduSync</strong> for documentation sync</span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>LogCollector</strong> for syslog</span></li>
+        </ul>
       </div>
     </div>
-    <div class="dl-aside">
-      <div class="tile"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></div>
-      <p><strong>Looking for the collector?</strong> Collectors are not downloaded from this site. VistaTech builds the collector software and delivers it. <a href="/#contact"><strong>Contact us →</strong></a></p>
+    <div class="dl-when center">
+      <p>The downloads are not open yet. They arrive with the 2027 open-source launch, and this page will carry each file, its version and its checksum.</p>
+      <div class="dl-actions">
+        <a class="pill" style="background:var(--teal-bright);border-color:var(--teal-bright)" href="/community">Follow the build</a>
+        <a class="more" href="/releases">Release notes →</a>
+        <a class="more" href="/#contact">Contact us →</a>
+      </div>
     </div>
   </div>
 </section>
