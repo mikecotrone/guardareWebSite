@@ -124,7 +124,9 @@
       <div class="tr-card"><h3>Data security</h3><ul>
         <li>Passwords stored only as scrypt hashes</li>
         <li>Collector credentials sealed at rest with AES-256-GCM</li>
-        <li>Session kept in a cookie scripts cannot read</li></ul></div>
+        <li>Authenticator secrets sealed at rest; recovery codes stored only as hashes</li>
+        <li>Session kept in a cookie scripts cannot read</li>
+        <li>Shipped web server settings enforce HTTPS (HSTS) and block framing by other sites</li></ul></div>
       <div class="tr-card"><h3>Access control</h3><ul>
         <li>Role-based access for platform, customer and read-only users</li>
         <li>Each customer's data scoped to that customer</li></ul></div>
@@ -133,7 +135,16 @@
         <li>Readable Audit Log page with CSV export</li></ul></div>
       <div class="tr-card"><h3>Software integrity</h3><ul>
         <li>Collector releases carry an Ed25519 signature</li>
-        <li>The console verifies the signature before a release is used</li></ul></div>
+        <li>Each collector verifies the signature itself and refuses a release that fails the check</li></ul></div>
+      <div class="tr-card"><h3>Sessions and first setup</h3><ul>
+        <li>Every user can see their open sessions, end one, or sign out everywhere</li>
+        <li>No default password: the first administrator gets a generated one-time password</li></ul></div>
+      <div class="tr-card"><h3>Collector enrollment</h3><ul>
+        <li>Each collector joins with its own one-time install code</li>
+        <li>The code expires after 72 hours and is stored only as a hash</li></ul></div>
+      <div class="tr-card"><h3>Security reviews</h3><ul>
+        <li>Internal code security reviews of the console and every collector service, November and December 2026</li>
+        <li>These are our own reviews, not a third-party audit or penetration test</li></ul></div>
     </div>
 
     <h2 id="subprocessors">Subprocessors</h2>
