@@ -57,7 +57,7 @@
       '.ck-btns{display:flex;gap:10px;flex:none}' +
       '.ck-btn{font:inherit;font-weight:600;border-radius:999px;padding:9px 20px;cursor:pointer;border:1px solid #2F4444;background:#fff;color:#2F4444;min-width:104px}' +
       '.ck-btn:focus-visible{outline:3px solid #7FB3B3;outline-offset:2px}' +
-      'footer .ck-links{margin:0 0 12px;font-size:1rem;font-weight:600}' +
+      'footer .ck-links{margin:12px 0 0;text-align:center;font-size:1rem;font-weight:600}' +
       'footer .ck-links a,footer .ck-links button{color:inherit;text-decoration:underline;font:inherit;background:none;border:0;padding:0;cursor:pointer}' +
       '@media (max-width:640px){.ck-bar{flex-direction:column;align-items:stretch}.ck-btns{justify-content:stretch}.ck-btn{flex:1}}';
     document.head.appendChild(st);
@@ -97,7 +97,7 @@
       var a = document.createElement('a'); a.href = '/privacy'; a.setAttribute('data-ck', 'privacy'); links.appendChild(a);
       links.appendChild(document.createTextNode(' · '));
       var b = document.createElement('button'); b.type = 'button'; b.setAttribute('data-ck', 'settings'); b.addEventListener('click', open); links.appendChild(b);
-      fine.parentNode.insertBefore(links, fine);
+      fine.parentNode.insertBefore(links, fine.nextSibling);
     }
     links.querySelector('[data-ck="trust"]').textContent = TRUST[lang()] || TRUST.en;
     links.querySelector('[data-ck="privacy"]').textContent = t.privacy;
