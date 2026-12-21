@@ -25,7 +25,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css?v=20261219b">
-<meta name="robots" content="noindex">
 <style>
   /* Trust page (draft). Would move into site.css on publish. */
   .pp-draft{background:#F4C95D;color:#3a2c00;font-size:.82rem;text-align:center;padding:6px 12px}
@@ -48,6 +47,7 @@
   .tr-card li{position:relative;padding-left:26px;margin-bottom:9px;font-size:.95rem;line-height:1.5}
   .tr-card li:before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border-radius:50%;background:var(--teal-bright);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm3.7 6.2-4.2 4.6a.8.8 0 0 1-1.1 0L4.3 8.7l1.1-1.1 1.5 1.5 3.6-4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm3.7 6.2-4.2 4.6a.8.8 0 0 1-1.1 0L4.3 8.7l1.1-1.1 1.5 1.5 3.6-4z'/%3E%3C/svg%3E") center/contain no-repeat}
   .tr-card p{margin:0;font-size:.95rem}
+  .tr-card li a{text-decoration:underline}
   .tr-tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
   .tr table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:520px}
   .tr th,.tr td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line);line-height:1.5}
@@ -105,7 +105,7 @@
       <aside class="tr-facts">
         <div><b>VistaTech, Inc.</b><span>Greensboro, North Carolina, USA</span></div>
         <div><b>Self-hosted</b><span>Runs on your network or your cloud</span></div>
-        <div><b>Open source</b><span>Arriving with the 2027 launch</span></div>
+        <div><b>Open source</b><span>Arriving with the 2027 launch. Licence at the 2027 release: AGPL-3.0</span></div>
       </aside>
     </div>
 
@@ -117,7 +117,7 @@
       <div class="tr-card"><h3>Sign-in security</h3><ul>
         <li>Two-step sign-in with an authenticator app, asked on every sign-in</li>
         <li>Passkeys: Touch ID, Face ID, Windows Hello or a security key</li>
-        <li>Single sign-on with Google or Microsoft</li>
+        <li>Single sign-on with Google. Microsoft Entra is coming.</li>
         <li>Recovery codes and an administrator reset</li></ul></div>
       <div class="tr-card"><h3>Protection against break-in attempts</h3><ul>
         <li>Rate limit on sign-in requests</li>
@@ -166,6 +166,11 @@
         <div class="tr-row"><span class="tr-badge tr-img"><svg class="tr-flag" viewBox="0 0 100 100" role="img" aria-label="United Kingdom"><defs><clipPath id="trc-uk"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#trc-uk)"><rect width="100" height="100" fill="#012169"/><path d="M0 0L100 100M100 0L0 100" stroke="#fff" stroke-width="20"/><path d="M0 0L100 100M100 0L0 100" stroke="#C8102E" stroke-width="7"/><path d="M50 0V100M0 50H100" stroke="#fff" stroke-width="30"/><path d="M50 0V100M0 50H100" stroke="#C8102E" stroke-width="18"/></g></svg></span><div><b>UK GDPR (United Kingdom)</b><p>The same Privacy Policy and consent rules apply to visitors in the United Kingdom. UK representative under Article 27: Euverify Ltd, London, United Kingdom.</p><a class="tr-st tr-ok tr-dl" href="/docs/domani-privacy-policy.pdf" download title="Download the Privacy Policy (PDF)">UK representative appointed <span aria-hidden="true">&darr;</span><span class="tr-sr"> (download the Privacy Policy, PDF)</span></a></div></div>
         <div class="tr-row"><span class="tr-badge tr-img"><svg class="tr-flag" viewBox="0 0 100 100" role="img" aria-label="United States"><defs><clipPath id="trc-us"><circle cx="50" cy="50" r="50"/></clipPath></defs><g clip-path="url(#trc-us)"><rect width="100" height="100" fill="#fff"/><rect y="0.00" width="100" height="7.69" fill="#B22234"/><rect y="15.38" width="100" height="7.69" fill="#B22234"/><rect y="30.77" width="100" height="7.69" fill="#B22234"/><rect y="46.15" width="100" height="7.69" fill="#B22234"/><rect y="61.54" width="100" height="7.69" fill="#B22234"/><rect y="76.92" width="100" height="7.69" fill="#B22234"/><rect y="92.31" width="100" height="7.69" fill="#B22234"/><rect width="58" height="53.85" fill="#3C3B6E"/><g fill="#fff"><polygon points="8.00,4.80 8.94,7.70 11.99,7.70 9.53,9.50 10.47,12.40 8.00,10.60 5.53,12.40 6.47,9.50 4.01,7.70 7.06,7.70"/><polygon points="22.00,4.80 22.94,7.70 25.99,7.70 23.53,9.50 24.47,12.40 22.00,10.60 19.53,12.40 20.47,9.50 18.01,7.70 21.06,7.70"/><polygon points="36.00,4.80 36.94,7.70 39.99,7.70 37.53,9.50 38.47,12.40 36.00,10.60 33.53,12.40 34.47,9.50 32.01,7.70 35.06,7.70"/><polygon points="50.00,4.80 50.94,7.70 53.99,7.70 51.53,9.50 52.47,12.40 50.00,10.60 47.53,12.40 48.47,9.50 46.01,7.70 49.06,7.70"/><polygon points="8.00,17.80 8.94,20.70 11.99,20.70 9.53,22.50 10.47,25.40 8.00,23.60 5.53,25.40 6.47,22.50 4.01,20.70 7.06,20.70"/><polygon points="22.00,17.80 22.94,20.70 25.99,20.70 23.53,22.50 24.47,25.40 22.00,23.60 19.53,25.40 20.47,22.50 18.01,20.70 21.06,20.70"/><polygon points="36.00,17.80 36.94,20.70 39.99,20.70 37.53,22.50 38.47,25.40 36.00,23.60 33.53,25.40 34.47,22.50 32.01,20.70 35.06,20.70"/><polygon points="50.00,17.80 50.94,20.70 53.99,20.70 51.53,22.50 52.47,25.40 50.00,23.60 47.53,25.40 48.47,22.50 46.01,20.70 49.06,20.70"/><polygon points="8.00,30.80 8.94,33.70 11.99,33.70 9.53,35.50 10.47,38.40 8.00,36.60 5.53,38.40 6.47,35.50 4.01,33.70 7.06,33.70"/><polygon points="22.00,30.80 22.94,33.70 25.99,33.70 23.53,35.50 24.47,38.40 22.00,36.60 19.53,38.40 20.47,35.50 18.01,33.70 21.06,33.70"/><polygon points="36.00,30.80 36.94,33.70 39.99,33.70 37.53,35.50 38.47,38.40 36.00,36.60 33.53,38.40 34.47,35.50 32.01,33.70 35.06,33.70"/><polygon points="50.00,30.80 50.94,33.70 53.99,33.70 51.53,35.50 52.47,38.40 50.00,36.60 47.53,38.40 48.47,35.50 46.01,33.70 49.06,33.70"/><polygon points="8.00,43.80 8.94,46.70 11.99,46.70 9.53,48.50 10.47,51.40 8.00,49.60 5.53,51.40 6.47,48.50 4.01,46.70 7.06,46.70"/><polygon points="22.00,43.80 22.94,46.70 25.99,46.70 23.53,48.50 24.47,51.40 22.00,49.60 19.53,51.40 20.47,48.50 18.01,46.70 21.06,46.70"/><polygon points="36.00,43.80 36.94,46.70 39.99,46.70 37.53,48.50 38.47,51.40 36.00,49.60 33.53,51.40 34.47,48.50 32.01,46.70 35.06,46.70"/><polygon points="50.00,43.80 50.94,46.70 53.99,46.70 51.53,48.50 52.47,51.40 50.00,49.60 47.53,51.40 48.47,48.50 46.01,46.70 49.06,46.70"/></g></g></svg></span><div><b>US state privacy laws</b><p>Rights and contact route set out in the Privacy Policy. We do not sell personal information.</p><a class="tr-st tr-ok tr-dl" href="/docs/domani-privacy-policy.pdf" download title="Download the Privacy Policy (PDF)">Covered in Privacy Policy <span aria-hidden="true">&darr;</span><span class="tr-sr"> (download the Privacy Policy, PDF)</span></a></div></div>
       </div>
+      <div class="tr-card"><h3>Privacy</h3><ul>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="#" data-ck-open>Cookie settings</a></li>
+        <li><a href="mailto:privacy@VistaTechGSO.com?subject=Privacy%20request">Make a privacy request</a></li>
+      </ul></div>
     </div>
   </div>
 </section>
