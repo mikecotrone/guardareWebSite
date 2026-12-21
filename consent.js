@@ -10,7 +10,8 @@
     it: { text: 'Usiamo i cookie di Google Analytics per contare le visite e vedere quali pagine vengono lette. Vengono impostati solo se accetti.', more: 'Informativa sulla privacy', yes: 'Accetta', no: 'Rifiuta', privacy: 'Privacy', settings: 'Impostazioni dei cookie', label: 'Avviso sui cookie' },
     pt: { text: 'Usamos cookies do Google Analytics para contar as visitas e ver quais páginas são lidas. Eles só são definidos se você aceitar.', more: 'Política de privacidade', yes: 'Aceitar', no: 'Recusar', privacy: 'Privacidade', settings: 'Configurações de cookies', label: 'Aviso de cookies' },
     fr: { text: 'Nous utilisons des cookies Google Analytics pour compter les visites et voir quelles pages sont lues. Ils ne sont déposés que si vous acceptez.', more: 'Politique de confidentialité', yes: 'Accepter', no: 'Refuser', privacy: 'Confidentialité', settings: 'Paramètres des cookies', label: 'Bandeau cookies' },
-    es: { text: 'Usamos cookies de Google Analytics para contar las visitas y ver qué páginas se leen. Solo se instalan si usted las acepta.', more: 'Política de privacidad', yes: 'Aceptar', no: 'Rechazar', privacy: 'Privacidad', settings: 'Configuración de cookies', label: 'Aviso de cookies' }
+    es: { text: 'Usamos cookies de Google Analytics para contar las visitas y ver qué páginas se leen. Solo se instalan si usted las acepta.', more: 'Política de privacidad', yes: 'Aceptar', no: 'Rechazar', privacy: 'Privacidad', settings: 'Configuración de cookies', label: 'Aviso de cookies' },
+    ja: { text: 'アクセス数を数え、どのページが読まれているかを知るために、Google アナリティクスの Cookie を使用します。Cookie は、同意いただいた場合にのみ設定されます。', more: 'プライバシーポリシー', yes: '同意する', no: '拒否する', privacy: 'プライバシー', settings: 'Cookie 設定', label: 'Cookie のお知らせ' }
   };
 
   window.dataLayer = window.dataLayer || [];
@@ -84,7 +85,7 @@
     bar.appendChild(p); bar.appendChild(box);
     document.body.appendChild(bar);
   }
-  var TRUST = { en: 'Trust', it: 'Fiducia', pt: 'Confiança', fr: 'Confiance', es: 'Confianza' };
+  var TRUST = { en: 'Trust', it: 'Fiducia', pt: 'Confiança', fr: 'Confiance', es: 'Confianza', ja: 'トラスト' };
   document.addEventListener('click', function (e) { var el = e.target && e.target.closest ? e.target.closest('[data-ck-open]') : null; if (el) { e.preventDefault(); open(); } });
   function footer() {
     var fine = document.querySelector('footer .fine'); if (!fine) return;
