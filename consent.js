@@ -1,7 +1,7 @@
 /* Domani cookie notice.
    Google Tag Manager (and through it Google Analytics) loads only after the visitor accepts.
    The choice is kept in localStorage under 'domani_consent' ('granted' | 'denied').
-   Footer gains two links on every page: Privacy, and Cookie settings (reopens this notice). */
+   Footer gains three links on every page: Trust, Privacy, and Cookie settings (reopens this notice). */
 (function () {
   var GTM_ID = 'GTM-TRHDVN3V';
   var KEY = 'domani_consent';
@@ -83,6 +83,8 @@
     bar.appendChild(p); bar.appendChild(box);
     document.body.appendChild(bar);
   }
+  var TRUST = { en: 'Trust', it: 'Fiducia', pt: 'Confiança', fr: 'Confiance', es: 'Confianza' };
+  document.addEventListener('click', function (e) { var el = e.target && e.target.closest ? e.target.closest('[data-ck-open]') : null; if (el) { e.preventDefault(); open(); } });
   function footer() {
     var fine = document.querySelector('footer .fine'); if (!fine) return;
     style();
@@ -90,11 +92,14 @@
     if (!links) {
       links = document.createElement('span'); links.className = 'ck-links';
       links.appendChild(document.createTextNode(' · '));
+      var tr = document.createElement('a'); tr.href = '/trust'; tr.setAttribute('data-ck', 'trust'); links.appendChild(tr);
+      links.appendChild(document.createTextNode(' · '));
       var a = document.createElement('a'); a.href = '/privacy'; a.setAttribute('data-ck', 'privacy'); links.appendChild(a);
       links.appendChild(document.createTextNode(' · '));
       var b = document.createElement('button'); b.type = 'button'; b.setAttribute('data-ck', 'settings'); b.addEventListener('click', open); links.appendChild(b);
       fine.appendChild(links);
     }
+    links.querySelector('[data-ck="trust"]').textContent = TRUST[lang()] || TRUST.en;
     links.querySelector('[data-ck="privacy"]').textContent = t.privacy;
     links.querySelector('[data-ck="settings"]').textContent = t.settings;
   }
