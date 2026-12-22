@@ -12,7 +12,7 @@
     en: {
       'meta.title': "Domani — Infrastructure Monitoring for MSPs & Enterprises",
       'nav.home': 'Home', 'nav.platform': 'Platform', 'nav.story': 'Story',
-      'nav.releases': 'Releases', 'nav.community': 'Community', 'nav.contact': 'Contact',
+      'nav.releases': 'Releases', 'nav.community': 'Community', 'nav.contact': 'Contact', 'nav.trust': 'Trust',
       'hero.eyebrow': '[do-man-ee]',
       'hero.h1a': "Every layer observed.",
       'hero.h1b': "Every stakeholder informed.",
@@ -656,7 +656,7 @@
     it: {
       'meta.title': "Domani — Monitoraggio dell'infrastruttura per MSP e aziende",
       'nav.home': 'Home', 'nav.platform': 'Piattaforma', 'nav.story': 'Storia',
-      'nav.releases': 'Release', 'nav.community': 'Community', 'nav.contact': 'Contatti',
+      'nav.releases': 'Release', 'nav.community': 'Community', 'nav.contact': 'Contatti', 'nav.trust': 'Fiducia',
       'hero.eyebrow': '[do-man-ee]',
       'hero.h1a': "Ogni livello osservato.",
       'hero.h1b': "Ogni stakeholder informato.",
@@ -1261,7 +1261,7 @@
     pt: {
       'meta.title': "Domani — Monitoramento de infraestrutura para MSPs e empresas",
       'nav.home': 'Início', 'nav.platform': 'Plataforma', 'nav.story': 'História',
-      'nav.releases': 'Versões', 'nav.community': 'Comunidade', 'nav.contact': 'Contato',
+      'nav.releases': 'Versões', 'nav.community': 'Comunidade', 'nav.contact': 'Contato', 'nav.trust': 'Confiança',
       'hero.eyebrow': '[do-man-ee]',
       'hero.h1a': "Cada camada observada.",
       'hero.h1b': "Cada parte interessada informada.",
@@ -1828,7 +1828,7 @@
     fr: {
       'meta.title': "Domani — Supervision d'infrastructure pour MSP et entreprises",
       'nav.home': 'Accueil', 'nav.platform': 'Plateforme', 'nav.story': 'Histoire',
-      'nav.releases': 'Versions', 'nav.community': 'Communauté', 'nav.contact': 'Contact',
+      'nav.releases': 'Versions', 'nav.community': 'Communauté', 'nav.contact': 'Contact', 'nav.trust': 'Confiance',
       'hero.eyebrow': '[do-man-ee]',
       'hero.h1a': "Chaque couche observée.",
       'hero.h1b': "Chaque partie prenante informée.",
@@ -2395,7 +2395,7 @@
     es: {
       'meta.title': "Domani — Monitorización de infraestructura para MSP y empresas",
       'nav.home': 'Inicio', 'nav.platform': 'Plataforma', 'nav.story': 'Historia',
-      'nav.releases': 'Versiones', 'nav.community': 'Comunidad', 'nav.contact': 'Contacto',
+      'nav.releases': 'Versiones', 'nav.community': 'Comunidad', 'nav.contact': 'Contacto', 'nav.trust': 'Confianza',
       'hero.eyebrow': '[do-man-ee]',
       'hero.h1a': "Cada capa observada.",
       'hero.h1b': "Cada parte interesada informada.",
@@ -2967,6 +2967,7 @@
       'nav.releases': "リリース",
       'nav.community': "コミュニティ",
       'nav.contact': "お問い合わせ",
+      'nav.trust': "トラスト",
       'hero.eyebrow': "[ドマーニ]",
       'hero.h1a': "すべてのレイヤーを観測。",
       'hero.h1b': "すべての関係者に情報を。",
