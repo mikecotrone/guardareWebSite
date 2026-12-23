@@ -130,7 +130,17 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     <div class="fx-main fx-list"><div><h3 data-i18n="fx.op1.h">Inventory</h3><p data-aud="ent" data-i18n="fx.op1.ent">Every device across every site in one list, organized by technology, that you can sort, filter and export, with firmware and the updates on offer.</p><p data-aud="msp" data-i18n="fx.op1.msp">Every device you manage in one list, organized by tenant first and then by technology, with firmware and the updates on offer.</p><p data-aud="isp" data-i18n="fx.op1.isp">Every device across your footprint in one list you can sort, filter and export, with firmware and the updates on offer.</p></div><div><h3 data-i18n="fx.op2.h">Events, incidents and alerting</h3><p data-aud="ent" data-i18n="fx.op2.ent">Log lines are parsed and the noise tuned out. When a rule matches, Domani alerts down the channels you configured for it: a ticket in your ITSM platform, a notification to on-call, or both.</p><p data-aud="msp" data-i18n="fx.op2.msp">When a rule matches, Domani alerts down the channels you configured for it, such as a ticket in your ITSM platform. Set a rule to auto-clear and the alert closes when the fault does.</p><p data-aud="isp" data-i18n="fx.op2.isp">When a rule matches, Domani alerts down the channels you configured for it: a ticket in your ITSM platform, a notification to on-call, or both.</p></div><div><h3 data-i18n="fx.op3.h">Maintenance windows</h3><p data-aud="ent" data-i18n="fx.op3.ent">Schedule change night once. It carries through to the ITSM integration, so planned work does not page on-call.</p><p data-aud="msp" data-i18n="fx.op3.msp">Schedule a customer’s change window once. It carries through to the ITSM integration, so your on-call is not paged for work you planned.</p><p data-aud="isp" data-i18n="fx.op3.isp">Schedule a maintenance window once. It carries through to the ITSM integration, so planned work does not page on-call.</p></div><div><h3 data-i18n="fx.op4.h">Uptime and status pages</h3><p data-aud="ent" data-i18n="fx.op4.ent">Checks from the Internet against every site, and a live status page for the departments that depend on the network.</p><p data-aud="msp" data-i18n="fx.op4.msp">A stakeholder-facing status page for each customer: something they open instead of calling you. How you offer it is your decision.</p><p data-aud="isp" data-i18n="fx.op4.isp">Checks from the Internet against each site, and a status page your stakeholders can open during an outage.</p></div><div><h3 data-i18n="fx.op5.h">Tenants, roles and audit</h3><p data-aud="ent" data-i18n="fx.op5.ent">Six roles enforced on every request, two-step sign-in and an audit log ready for the security review.</p><p data-aud="msp" data-i18n="fx.op5.msp">The customer is the tenant. Multi-Tenant by design, with six roles, two-step sign-in and an audit log.</p><p data-aud="isp" data-i18n="fx.op5.isp">Six roles enforced on every request, two-step sign-in and an audit log.</p></div><div><h3 data-i18n="fx.op6.h">Cameras, recorders and doors</h3><p data-aud="ent" data-i18n="fx.op6.ent">Building systems under the same watch as the network, so facilities and IT read from one console.</p><p data-aud="msp" data-i18n="fx.op6.msp">Add video and door access to what you manage for a customer without adding another tool to your stack.</p><p data-aud="isp" data-i18n="fx.op6.isp">Cameras, recorders and door access at your own facilities, under the same watch as the network.</p></div></div>
   </div>
 </section>
-<section id="maintenance" class="fx mist">
+<section id="alerting" class="fx mist">
+  <div class="container fx-two">
+    <div class="fx-side">
+      <h2 data-i18n="fx.al.h2">From signal to alert, without the complexity</h2>
+      <div class="fx-intro"><p data-i18n="fx.al.p">Powerful alerting should not require a specialist to configure it. Domani guides your team from the condition that matters to a verified rule, in one editor and in plain language.</p></div>
+      <ul class="fx-points"><li><strong data-i18n="fx.al.l1h">Start from a ready-made rule.</strong> <span data-i18n="fx.al.l1">More than 50 rules cover devices, ports, wireless, power, cameras, door access, voice, and network paths.</span></li><li><strong data-i18n="fx.al.l2h">Start from what you see.</strong> <span data-i18n="fx.al.l2">Create a rule directly from a graph, a network path, a log line, or a call, with the details already filled in.</span></li><li><strong data-i18n="fx.al.l3h">Follow six guided steps.</strong> <span data-i18n="fx.al.l3">Choose the data, the device, the trigger, the clearing condition, the message, and the destination. No query language and no scripts.</span></li><li><strong data-i18n="fx.al.l4h">Save with confidence.</strong> <span data-i18n="fx.al.l4">Domani reads each rule back in plain language and does not save one that is incomplete.</span></li></ul>
+    </div>
+    <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-alert-rule.webp" width="1000" height="562" loading="lazy" style="height:auto" alt="Domani console: three ready-made alert rules offered from a call, each explained in plain language"></div></figure></div>
+  </div>
+</section>
+<section id="maintenance" class="fx">
   <div class="container">
     <h2 data-i18n="fx.mw.h2">Planned work, without the pages</h2>
     <div class="fx-intro wide"><p data-i18n="fx.mw.p">Put change night on the calendar before it starts. Domani keeps watching and keeps recording during the window, and on-call is not paged for work you planned. Anything still open when the window ends is paged then.</p></div>
@@ -140,7 +150,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="voice" class="fx">
+<section id="voice" class="fx mist">
   <div class="container fx-two rev">
     <div class="fx-side">
       <h2 data-i18n="fx.voice.h2">Voice, under the same watch</h2>
@@ -150,7 +160,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-voice-dashboard-v2.webp" width="1600" height="929" loading="lazy" style="height:auto" alt="Domani console: voice dashboard with calls in progress, phones online and trunk status"></div></figure></div>
   </div>
 </section>
-<section id="power" class="fx mist">
+<section id="power" class="fx">
   <div class="container">
     <h2 data-i18n="fx.power.h2">Power, down to the outlet</h2>
     <div class="fx-intro wide"><p data-aud="ent isp" data-i18n="fx.power.p">UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.</p><p data-aud="msp" data-i18n="fx.power.p.msp">Each customer’s UPSs and smart PDUs sit in the same console as the equipment they feed, so power is watched alongside everything it keeps running.</p></div>
@@ -160,7 +170,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="reporting" class="fx">
+<section id="reporting" class="fx mist">
   <div class="container">
     <div class="fx-two rev">
       <div class="fx-side">
@@ -176,7 +186,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="escalation" class="fx mist">
+<section id="escalation" class="fx">
   <div class="container">
     <h2 data-i18n="fx.solve.h2">Solve the hard ones</h2>
     <p class="fx-intro wide" data-i18n="fx.solve.p">The escalation toolkit: what a tier 2 or tier 3 engineer opens when the ticket lands on their desk. Pick the question you would be asking.</p>
@@ -186,7 +196,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
-<section id="more" class="fx">
+<section id="more" class="fx mist">
   <div class="container">
     <h2 data-i18n="ft.more.h2">Also in the console.</h2>
     <div class="fx-also">
@@ -235,7 +245,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 })();
 </script>
 <script src="/site.js?v=20261212c"></script>
-<script src="/i18n.js?v=20261221mw"></script>
+<script src="/i18n.js?v=20261223cl"></script>
 <script src="/consent.js?v=20261221ja"></script>
 </body>
 </html>
