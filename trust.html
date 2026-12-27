@@ -114,11 +114,12 @@
     <nav class="tr-tabs" aria-label="Sections"><a href="#quantum">Quantum-safe</a><a href="#controls">Controls</a><a href="#subprocessors">Subprocessors</a><a href="#compliance">Compliance</a></nav>
 
     <h2 id="quantum">Quantum-safe connections</h2>
-    <p class="tr-lead">Someone could record encrypted traffic today and keep it until a quantum computer can open it. The console in your browser and each collector's control link now use a key exchange designed to withstand that.</p>
+    <p class="tr-lead">Someone could record encrypted traffic today and keep it until a quantum computer can open it. The console in your browser, each collector's control link and the settings its services load now use a key exchange designed to withstand that.</p>
     <div class="tr-grid">
       <div class="tr-card"><h3>What is protected</h3><ul>
         <li>The console in your browser</li>
         <li>Each collector's control link: the status it reports and the commands it receives</li>
+        <li>The settings that the Normalizer, Events Director and HuduSync load from the console</li>
         <li>Checked on our own live console and every collector we run, December 26, 2026</li></ul></div>
       <div class="tr-card"><h3>How it works</h3><ul>
         <li>Two key exchanges in one: X25519, widely used today, and ML-KEM, the standard NIST published as FIPS 203</li>
@@ -130,7 +131,7 @@
         <li>Older browsers still connect, with standard TLS encryption</li></ul></div>
     </div>
     <div class="tr-grid tr-one">
-      <div class="tr-card"><h3>What comes next, and what we do not claim</h3><p>Next are the remaining collector service connections, then signatures and passkeys. Connections to other companies' services also depend on their side, so they are not part of this. This is our own check, not a certification.</p></div>
+      <div class="tr-card"><h3>What comes next, and what we do not claim</h3><p>Next we check the links that carry monitoring data and logs in the same way. Signatures and passkeys come after that. Connections to other companies' services also depend on their side, so they are not part of this. This is our own check, not a certification.</p></div>
     </div>
     <figure class="shot tr-shot"><div class="shot-frame"><img src="/img/trust-quantum-safe.webp" width="2292" height="522" loading="lazy" style="height:auto" alt="A collector's page in the Domani console. The cloud connection line reads: Reports, TLS 1.3, X25519MLKEM768. Commands, TLS 1.3, X25519MLKEM768. Quantum-safe."></div><figcaption>You can check it yourself: each collector's page names the key exchange its control link used. Shown with demo data.</figcaption></figure>
 
