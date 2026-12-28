@@ -750,7 +750,7 @@
       'arch.svg.dn1': "impostazioni,",
       'arch.svg.dn2': "update, comandi",
       'arch.svg.tag': "Un cloud per tutti i tuoi clienti",
-      'arch.svg.t1h': "Console dal vivo",
+      'arch.svg.t1h': "Console in tempo reale",
       'arch.svg.t1s': "Ogni cliente, una schermata",
       'arch.svg.t2h': "Configurazione",
       'arch.svg.t2s': "Qui, e inviata al salvataggio",
