@@ -58,12 +58,11 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 .fx-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
 .fx-pair h3{margin:18px 0 0;font-size:1.1rem;font-weight:600}
 .fx-pair p{margin:6px 0 0;line-height:1.65;opacity:.86}
-.fx-also{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px}
+.fx-also{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
 .fx-also h3{margin:0;padding-top:16px;border-top:1px solid var(--line);font-size:1.1rem;font-weight:600}
 .fx-also p{margin:6px 0 0;line-height:1.65;opacity:.86}
 .fx-more-link{margin:30px 0 0}
 .fx-more-link a{color:var(--teal);font-weight:600}
-@media (max-width:980px){.fx-also{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fx-panel{display:none}
 .fx-panel.on{display:block}
 .fx-why p{margin:24px 0 0;font-size:1.2rem;font-weight:600;line-height:1.55;max-width:52ch}
@@ -170,6 +169,27 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     </div>
   </div>
 </section>
+<section id="fiber" class="fx mist">
+  <div class="container">
+    <h2 data-i18n="fx.fib.h2">Fiber, strand by strand</h2>
+    <div class="fx-intro wide"><p data-i18n="fx.fib.p">Follow both strands of a link from one switch port to the other: through each patch panel, cable, buffer tube and splice box, with the route on a street map.</p></div>
+    <figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-fiber-map.webp" width="1600" height="656" loading="lazy" style="height:auto" alt="Domani console: a fiber link traced across a street map of Rome, with one cable of it opened to show its buffer tubes and the two strands in use"></div><figcaption data-i18n="fx.demo">Demo data: a made-up fiber network in Rome.</figcaption></figure>
+    <div class="fx-two" style="margin-top:44px">
+      <div class="fx-side"><ul class="fx-points"><li><strong data-i18n="fx.fib.l1h">Switch to switch.</strong> <span data-i18n="fx.fib.l1">Every stop is listed in order, with the tube, the strand colors and the length of each cable.</span></li><li><strong data-i18n="fx.fib.l2h">Any cable, any splice box.</strong> <span data-i18n="fx.fib.l2">Open a cable to see which strands are in use, which are dark and which stop short. Open a splice box to see what is joined to what.</span></li><li><strong data-i18n="fx.fib.l3h">Your GIS, read only.</strong> <span data-i18n="fx.fib.l3">Domani reads your fiber layers from Esri ArcGIS and never writes to them. Tracing takes a GIS that records strands and splices, with its field names matched to Domani first.</span></li><li><strong data-i18n="fx.fib.l4h">No GIS? Draw it.</strong> <span data-i18n="fx.fib.l4">Place your racks on a floor plan, draw the cables between them, and trace strands the same way.</span></li></ul></div>
+      <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-fiber-trace.webp" width="1200" height="1072" loading="lazy" style="height:auto" alt="Domani console: both strands of a link listed stop by stop, from a switch port through patch panels, cables and a splice box to the far switch port"></div><figcaption data-i18n="fx.demo">Demo data: a made-up fiber network in Rome.</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+<section id="racks" class="fx">
+  <div class="container fx-two rev">
+    <div class="fx-side">
+      <h2 data-i18n="fx.rk.h2">Racks, down to the port</h2>
+      <div class="fx-intro"><p data-i18n="fx.rk.p">Build each rack as it stands in the room, then see where every cord goes.</p></div>
+      <ul class="fx-points"><li><strong data-i18n="fx.rk.l1h">Every rack unit.</strong> <span data-i18n="fx.rk.l1">Switches, servers, patch panels and power, each in its own place in the rack.</span></li><li><strong data-i18n="fx.rk.l2h">Every panel port.</strong> <span data-i18n="fx.rk.l2">See what is patched in front of a port and which cable runs behind it, for fiber and copper.</span></li><li><strong data-i18n="fx.rk.l3h">One pair at a time.</strong> <span data-i18n="fx.rk.l3">Click a strand and only its pair stays lit, with the cord drawn into the switch port it lands on.</span></li><li><strong data-i18n="fx.rk.l4h">Racks and fiber together.</strong> <span data-i18n="fx.rk.l4">A traced link shows the racks at both ends, and each one opens in Rack Management.</span></li></ul>
+    </div>
+    <div class="fx-main"><figure class="shot"><div class="shot-frame"><div class="shot-bar"><span></span><span></span><span></span></div><img src="/img/feat-racks.webp" width="1600" height="879" loading="lazy" style="height:auto" alt="Domani console: a rack drawn unit by unit, with fiber patch panels, numbered ports and the cord that leaves each one"></div><figcaption data-i18n="fx.demo">Demo data: a made-up fiber network in Rome.</figcaption></figure></div>
+  </div>
+</section>
 <section id="reporting" class="fx mist">
   <div class="container">
     <div class="fx-two rev">
@@ -202,7 +222,6 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
     <div class="fx-also">
       <div><h3 data-i18n="ft.wifi.h">Wireless</h3><p data-i18n="ft.wifi.p">Wireless networks monitored in the same console as the wired network.</p></div>
       <div><h3 data-i18n="ft.route.h">Routing map</h3><p data-i18n="ft.route.p">Routing shown as a map of the network.</p></div>
-      <div><h3 data-i18n="ft.rack.h">Rack management</h3><p data-i18n="ft.rack.p">Racks and the equipment in them, recorded alongside the devices Domani monitors.</p></div>
       <div><h3 data-i18n="ft.lang.h">Six languages</h3><p data-i18n="ft.lang.p">The console runs in English, Italian, French, Spanish, Portuguese, and Japanese, in a light or dark theme.</p></div>
     </div>
     <p class="fx-more-link"><a href="/architecture#core" data-i18n="ft.corelink">See how the collectors themselves are managed →</a></p>
@@ -245,7 +264,7 @@ body[data-audience="ent"] [data-aud~="ent"],body[data-audience="msp"] [data-aud~
 })();
 </script>
 <script src="/site.js?v=20261212c"></script>
-<script src="/i18n.js?v=20261223cl"></script>
+<script src="/i18n.js?v=20261228fr"></script>
 <script src="/consent.js?v=20261221ja"></script>
 </body>
 </html>
