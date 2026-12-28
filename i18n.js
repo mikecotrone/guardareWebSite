@@ -111,6 +111,8 @@
       'ft.lang.p': "The console runs in English, Italian, French, Spanish, Portuguese, and Japanese, in a light or dark theme.",
       'ft.cta.h2': "See it on your own network.",
       'arch.where.cap': "Where Domani runs: a collector at each site, and DomaniCloud tying every site together.",
+      'arch.where.img': "/img/arch-deployment.webp",
+      'arch.where.alt': "Diagram: collectors at three customer sites call home to DomaniCloud, which serves the web console to the operations team and status pages to stakeholders",
       'cl.h2': "Cloud Link: the collector calls home.",
       'cl.lead': "Every collector starts its own connection to DomaniCloud and signs in with its own signed token. Traffic is TLS-encrypted, and there are no inbound firewall ports to open at the customer site. A quantum-safe key exchange protects the control link, which carries each collector’s status and your commands, and the settings its services load.",
       'cl.c1.h': "Outbound only",
@@ -836,6 +838,8 @@
       'ft.lang.p': "La console è disponibile in inglese, italiano, francese, spagnolo, portoghese e giapponese, con tema chiaro o scuro.",
       'ft.cta.h2': "Guardalo sulla tua rete.",
       'arch.where.cap': "Dove gira Domani: un collector in ogni sede e DomaniCloud a collegare tutte le sedi.",
+      'arch.where.img': "/img/arch-deployment-it.webp",
+      'arch.where.alt': "Schema: i collector in tre sedi dei clienti chiamano DomaniCloud, che offre la console web al team operativo e le pagine di stato agli stakeholder",
       'cl.h2': "Cloud Link: è il collector a chiamare casa.",
       'cl.lead': "Ogni collector avvia la propria connessione a DomaniCloud e si autentica con un proprio token firmato. Il traffico è cifrato con TLS e non ci sono porte firewall in ingresso da aprire nella sede del cliente. Uno scambio di chiavi resistente ai computer quantistici protegge il canale di controllo, che trasporta lo stato di ogni collector e i tuoi comandi, e le impostazioni caricate dai suoi servizi.",
       'cl.c1.h': "Solo in uscita",
@@ -1527,6 +1531,8 @@
       'ft.lang.p': "O console funciona em inglês, italiano, francês, espanhol, português e japonês, em tema claro ou escuro.",
       'ft.cta.h2': "Veja na sua própria rede.",
       'arch.where.cap': "Onde o Domani roda: um collector em cada local e a DomaniCloud conectando todos os locais.",
+      'arch.where.img': "/img/arch-deployment-pt.webp",
+      'arch.where.alt': "Diagrama: collectors em três locais de clientes se conectam à DomaniCloud, que oferece o console web à equipe de operações e as páginas de status às partes interessadas",
       'cl.h2': "Cloud Link: é o collector que liga para casa.",
       'cl.lead': "Cada collector inicia a própria conexão com a DomaniCloud e se autentica com um token assinado próprio. O tráfego é criptografado com TLS, e não há portas de firewall de entrada para abrir no local do cliente. Uma troca de chaves resistente a computadores quânticos protege o canal de controle, que leva o status de cada collector e os seus comandos, e as configurações que os serviços dele carregam.",
       'cl.c1.h': "Somente saída",
@@ -2180,6 +2186,8 @@
       'ft.lang.p': "La console fonctionne en anglais, italien, français, espagnol, portugais et japonais, en thème clair ou sombre.",
       'ft.cta.h2': "Voyez-le sur votre propre réseau.",
       'arch.where.cap': "Où Domani s’exécute : un collector sur chaque site, et DomaniCloud pour relier tous les sites.",
+      'arch.where.img': "/img/arch-deployment-fr.webp",
+      'arch.where.alt': "Schéma : les collectors de trois sites clients se connectent à DomaniCloud, qui fournit la console web à l’équipe d’exploitation et les pages d’état aux parties prenantes",
       'cl.h2': "Cloud Link : c’est le collector qui appelle.",
       'cl.lead': "Chaque collector ouvre sa propre connexion vers DomaniCloud et s’authentifie avec son propre jeton signé. Le trafic est chiffré en TLS, et aucun port entrant n’est à ouvrir sur le pare-feu du site client. Un échange de clés résistant aux ordinateurs quantiques protège le canal de contrôle, qui transporte l’état de chaque collector et vos commandes, ainsi que les paramètres chargés par ses services.",
       'cl.c1.h': "Sortant uniquement",
@@ -2833,6 +2841,8 @@
       'ft.lang.p': "La consola funciona en inglés, italiano, francés, español, portugués y japonés, en tema claro u oscuro.",
       'ft.cta.h2': "Míralo en tu propia red.",
       'arch.where.cap': "Dónde se ejecuta Domani: un collector en cada sitio y DomaniCloud uniendo todos los sitios.",
+      'arch.where.img': "/img/arch-deployment-es.webp",
+      'arch.where.alt': "Diagrama: los collectors de tres sitios de clientes se conectan a DomaniCloud, que ofrece la consola web al equipo de operaciones y las páginas de estado a las partes interesadas",
       'cl.h2': "Cloud Link: es el collector quien llama a casa.",
       'cl.lead': "Cada collector inicia su propia conexión con DomaniCloud y se autentica con su propio token firmado. El tráfico va cifrado con TLS y no hay puertos de firewall entrantes que abrir en el sitio del cliente. Un intercambio de claves resistente a los ordenadores cuánticos protege el canal de control, que transporta el estado de cada collector y tus comandos, y la configuración que cargan sus servicios.",
       'cl.c1.h': "Solo saliente",
@@ -3499,6 +3509,8 @@
       'ft.lang.p': "コンソールは英語、イタリア語、フランス語、スペイン語、ポルトガル語、日本語に対応し、ライトまたはダークのテーマで使えます。",
       'ft.cta.h2': "ご自身のネットワークでご覧ください。",
       'arch.where.cap': "Domani が動く場所：各拠点にコレクター、そしてすべての拠点を結ぶ DomaniCloud。",
+      'arch.where.img': "/img/arch-deployment-ja.webp",
+      'arch.where.alt': "図：3 つの顧客拠点のコレクターが DomaniCloud に接続し、DomaniCloud は運用チームに Web コンソールを、関係者にステータスページを提供します",
       'cl.h2': "Cloud Link：コレクターの側から接続します。",
       'cl.lead': "各コレクターは自分から DomaniCloud への接続を開始し、自身の署名付きトークンでサインインします。通信は TLS で暗号化され、顧客拠点のファイアウォールで受信ポートを開ける必要はありません。各コレクターの状態とお客様のコマンドを運ぶ制御用の接続と、各サービスによる設定の読み込みには、量子コンピューターに耐える鍵交換を使用しています。",
       'cl.c1.h': "送信方向のみ",
@@ -4152,6 +4164,14 @@
       var k = el.getAttribute('data-i18n-ph');
       var v = dict[k] != null ? dict[k] : T.en[k];
       if (v != null) el.setAttribute('placeholder', v);
+    });
+    /* pictures with words in them: one file per language */
+    ['src', 'alt'].forEach(function (n) {
+      document.querySelectorAll('img[data-i18n-' + n + ']').forEach(function (el) {
+        var k = el.getAttribute('data-i18n-' + n);
+        var v = dict[k] != null ? dict[k] : T.en[k];
+        if (v != null && el.getAttribute(n) !== v) el.setAttribute(n, v);
+      });
     });
     var btn = document.querySelector('.lang-current');
     if (btn) btn.textContent = LABELS[lang];
