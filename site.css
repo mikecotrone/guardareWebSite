@@ -119,6 +119,8 @@
   /* Flow diagram */
   .flow{border-top:1px solid var(--line);padding:56px 0 8px;margin-bottom:56px;display:flex;justify-content:center}
   .flow svg,.flow video{width:min(860px,100%);height:auto;display:block}
+  .flow .flow-m{display:none;max-width:440px}
+  @media (max-width:760px){.flow .flow-d{display:none}.flow .flow-m{display:block}}
   @media (prefers-reduced-motion:reduce){.flow .flow-pk{display:none}}
 
   /* Timeline */
