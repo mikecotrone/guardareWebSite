@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Support Subscriptions for Open-Source Monitoring · Domani</title>
-<meta name="description" content="Optional support subscriptions for Domani, from the team that builds it: business-hours to 24 × 7 cover, priced by collectors, never by device.">
+<meta name="description" content="Domani support from the team that builds it: a Quick Start setup, support plans priced by collectors and never by device, and development.">
 <link rel="canonical" href="https://domanicloud.com/support">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Domani">
 <meta property="og:title" content="Support Subscriptions for Open-Source Monitoring · Domani">
-<meta property="og:description" content="Optional support subscriptions for Domani, from the team that builds it: business-hours to 24 × 7 cover, priced by collectors, never by device.">
+<meta property="og:description" content="Domani support from the team that builds it: a Quick Start setup, support plans priced by collectors and never by device, and development.">
 <meta property="og:url" content="https://domanicloud.com/support">
 <meta property="og:image" content="https://domanicloud.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Support Subscriptions for Open-Source Monitoring · Domani">
-<meta name="twitter:description" content="Optional support subscriptions for Domani, from the team that builds it: business-hours to 24 × 7 cover, priced by collectors, never by device.">
+<meta name="twitter:description" content="Domani support from the team that builds it: a Quick Start setup, support plans priced by collectors and never by device, and development.">
 <meta name="twitter:image" content="https://domanicloud.com/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
@@ -50,6 +50,16 @@
   .cmp-wrap{overflow-x:auto}
   .faq{max-width:780px;margin:0 auto;display:grid;gap:22px}
   .faq h3{margin-bottom:6px}.faq p{opacity:.85}
+  .hours{text-align:center;margin:-22px auto 44px;font-size:.95rem}
+  .plan .qs{background:var(--teal-10);border-radius:var(--radius-sm);padding:12px 16px;margin:0 0 20px;font-size:.92rem;line-height:1.45}
+  .plan .qs b{display:block;color:var(--teal);font-weight:600}
+  .plan .with{font-size:.86rem;font-weight:600;color:var(--teal);margin-bottom:2px}
+  .plan .hrs{font-weight:600;font-size:.95rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:14px 0 18px}
+  #quick-start .plan ul{margin-bottom:0}
+  .bring{max-width:880px;margin:40px auto 0;text-align:center;font-size:.98rem}.bring b{font-weight:600}
+  .card .how{font-weight:600;color:var(--teal);font-size:.92rem;line-height:1.4;margin-bottom:10px}
+  .ships{text-align:center;margin-top:36px;font-weight:600;color:var(--teal)}
+  @media (max-width: 980px){#development .cols-3{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
   @media (max-width: 980px){.plans{grid-template-columns:1fr;max-width:520px;margin:0 auto}.plan .for{min-height:0}}
   @media (max-width: 760px){.cmp{min-width:560px}}
 </style>
@@ -79,7 +89,7 @@
     <div class="container">
     <div class="eyebrow" data-i18n="eb.support">il supporto — the support</div>
     <h1 data-i18n="sup.head.1">Free to run. Backed by the people who build it.</h1>
-    <p class="sub" data-i18n="sup.head.2">Domani carries no license fee and no per-device charge. Optional support subscriptions come from VistaTech, the team that writes the platform and runs it every day.</p>
+    <p class="sub" data-i18n="sup.head.2">Domani carries no license fee and no per-device charge. Get help starting, a team to call, or something new built, from VistaTech, the team that writes the platform and runs it every day.</p>
   </div>
 </section>
 <section id="plans">
@@ -89,50 +99,117 @@
       <h2 data-i18n="sup.plans.1">Support subscriptions.</h2>
       <p class="lead" data-i18n="sup.plans.2">One annual subscription, priced by coverage and the number of collectors you run. Devices, sites, users and metrics are never counted.</p>
     </div>
+    <p class="hours" data-i18n="sup.new.hours">Support runs in business hours, Monday to Friday. Response times count support hours only.</p>
     <div class="plans">
       <div class="plan">
         <h3>Standard</h3>
         <p class="for" data-i18n="sup.plans.3">For teams that run Domani themselves and want an expert to call on.</p>
         <div class="price" data-i18n="sup.plans.4">Contact us</div>
         <div class="bill" data-i18n="sup.plans.5">Billed annually · up to 2 collectors</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.6">Business hours, Monday to Friday</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.7">First response by the next business day</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.8">10 support cases a year</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.9">2 named support contacts</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.10">Access to the support portal</span></li></ul>
+        <div class="qs"><b>Quick Start</b><span data-i18n="sup.new.qs1">Add it for a one-time price</span></div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.17">Unlimited support cases</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.rt">Remote troubleshooting when a case needs it</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.7">First response by the next business day</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.9">2 named support contacts</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.10">Access to the support portal</span></li></ul>
         <a class="pill ghost" href="/#contact" data-i18n="sup.plans.11">Talk to us</a>
       </div>
-      <div class="plan feat"><span class="tag" data-i18n="sup.plans.12">Most chosen</span>
+      <div class="plan feat"><span class="tag" data-i18n="sup.plans.12">Recommended</span>
         <h3>Business</h3>
         <p class="for" data-i18n="sup.plans.13">For production deployments that need answers the same day.</p>
         <div class="price" data-i18n="sup.plans.4">Contact us</div>
         <div class="bill" data-i18n="sup.plans.14">Billed annually · priced per collector</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.6">Business hours, Monday to Friday</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.15">First response within 4 hours</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.16">Emergency response within 4 hours</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.17">Unlimited support cases</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.18">4 named support contacts</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.19">Remote troubleshooting sessions</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.20">Guided upgrades and a yearly health review</span></li></ul>
+        <div class="qs"><b>Quick Start</b><span data-i18n="sup.new.qs2">Included in your first year</span></div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.allstd">Everything in Standard</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.r4">First response within 4 support hours</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.d8">8 development hours a year</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.20">Guided upgrades and a yearly health review</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.18">4 named support contacts</span></li></ul>
         <a class="pill" href="/#contact" data-i18n="sup.plans.11">Talk to us</a>
       </div>
       <div class="plan">
         <h3>Premier</h3>
-        <p class="for" data-i18n="sup.plans.21">For MSPs, ISPs and enterprises where monitoring is mission-critical.</p>
+        <p class="for" data-i18n="sup.plans.21">For MSPs, ISPs and enterprises that want an engineer who knows their network.</p>
         <div class="price" data-i18n="sup.plans.22">Custom</div>
         <div class="bill" data-i18n="sup.plans.23">Annual agreement · unlimited collectors</div>
-        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.24">24 hours a day, 7 days a week</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.25">Emergency response within 1 hour</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.17">Unlimited support cases</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.26">10 named support contacts</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.27">Upgrades performed by the Domani team</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.28">A named engineer who knows your deployment</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.29">Onboarding and custom Cadenza hours included</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.30">Priority on development requests, with a direct line to the product team</span></li></ul>
-        <a class="pill" href="/#contact" data-i18n="sup.plans.31">Request a quote</a>
+        <div class="qs"><b>Quick Start</b><span data-i18n="sup.new.qs3">Included in your first year, as a planned rollout</span></div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.allbus">Everything in Business</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.e1">Emergencies answered within 1 support hour</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.d40">40 development hours a year</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.28">A named engineer who knows your deployment</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.27">Upgrades performed by the Domani team</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.new.hp">Quarterly health reviews and phone support</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.plans.26">10 named support contacts</span></li></ul>
+        <a class="pill ghost" href="/#contact" data-i18n="sup.plans.31">Request a quote</a>
       </div>
     </div>
     <div class="cmp-wrap"><table class="cmp">
       <thead><tr><th data-i18n="sup.plans.32">Compare</th><th>Standard</th><th>Business</th><th>Premier</th></tr></thead>
       <tbody>
-        <tr><td data-i18n="sup.plans.33">Support hours</td><td>8 × 5</td><td>8 × 5</td><td>24 × 7</td></tr>
-        <tr><td data-i18n="sup.plans.34">First response</td><td data-i18n="sup.plans.35">Next business day</td><td data-i18n="sup.plans.36">4 hours</td><td data-i18n="sup.plans.37">2 hours</td></tr>
-        <tr><td data-i18n="sup.plans.38">Emergency response</td><td class="n">—</td><td data-i18n="sup.plans.36">4 hours</td><td data-i18n="sup.plans.39">1 hour</td></tr>
-        <tr><td data-i18n="sup.plans.40">Support cases</td><td data-i18n="sup.plans.41">10 a year</td><td data-i18n="sup.plans.42">Unlimited</td><td data-i18n="sup.plans.42">Unlimited</td></tr>
-        <tr><td data-i18n="sup.plans.43">Named contacts</td><td>2</td><td>4</td><td>10</td></tr>
+        <tr><td data-i18n="sup.plans.33">Support hours</td><td>8 × 5</td><td>8 × 5</td><td>8 × 5</td></tr>
+        <tr><td data-i18n="sup.plans.34">First response</td><td data-i18n="sup.plans.35">Next business day</td><td data-i18n="sup.new.t4">4 support hours</td><td data-i18n="sup.new.t2">2 support hours</td></tr>
+        <tr><td data-i18n="sup.plans.38">Emergency response</td><td class="n">—</td><td data-i18n="sup.new.t4">4 support hours</td><td data-i18n="sup.new.t1">1 support hour</td></tr>
+        <tr><td data-i18n="sup.plans.40">Support cases</td><td data-i18n="sup.plans.42">Unlimited</td><td data-i18n="sup.plans.42">Unlimited</td><td data-i18n="sup.plans.42">Unlimited</td></tr>
+        <tr><td data-i18n="sup.plans.47">Remote troubleshooting</td><td class="y" data-i18n="sup.plans.48">Included</td><td class="y" data-i18n="sup.plans.48">Included</td><td class="y" data-i18n="sup.plans.48">Included</td></tr>
+        <tr><td>Quick Start</td><td data-i18n="sup.new.tq1">One-time price</td><td data-i18n="sup.new.tq2">First year</td><td data-i18n="sup.new.tq3">First year, planned rollout</td></tr>
+        <tr><td data-i18n="sup.new.td">Development hours</td><td data-i18n="sup.new.td1">By the block</td><td data-i18n="sup.new.td2">8 a year</td><td data-i18n="sup.new.td3">40 a year</td></tr>
         <tr><td data-i18n="sup.plans.44">Collectors covered</td><td data-i18n="sup.plans.45">Up to 2</td><td data-i18n="sup.plans.46">Priced per collector</td><td data-i18n="sup.plans.65">Unlimited</td></tr>
-        <tr><td data-i18n="sup.plans.47">Remote troubleshooting</td><td class="n">—</td><td class="y" data-i18n="sup.plans.48">Included</td><td class="y" data-i18n="sup.plans.48">Included</td></tr>
+        <tr><td data-i18n="sup.plans.43">Named contacts</td><td>2</td><td>4</td><td>10</td></tr>
         <tr><td data-i18n="sup.plans.49">Upgrades</td><td data-i18n="sup.plans.50">Self-service</td><td data-i18n="sup.plans.51">Guided</td><td data-i18n="sup.plans.52">Done for you</td></tr>
         <tr><td data-i18n="sup.plans.53">Health review</td><td class="n">—</td><td data-i18n="sup.plans.54">Yearly</td><td data-i18n="sup.plans.55">Quarterly</td></tr>
         <tr><td data-i18n="sup.plans.56">Named engineer</td><td class="n">—</td><td class="n">—</td><td class="y" data-i18n="sup.plans.48">Included</td></tr>
-        <tr><td data-i18n="sup.plans.57">Onboarding and Cadenza hours</td><td class="n">—</td><td data-i18n="sup.plans.58">Add-on</td><td data-i18n="sup.plans.59">20 hours a year</td></tr>
-        <tr><td data-i18n="sup.plans.60">Development requests</td><td data-i18n="sup.plans.61">Community board</td><td data-i18n="sup.plans.62">Reviewed by the product team</td><td data-i18n="sup.plans.63">Priority, written answer in 10 business days</td></tr>
         <tr><td data-i18n="sup.plans.64">Phone support</td><td class="n">—</td><td class="n">—</td><td class="y" data-i18n="sup.plans.48">Included</td></tr>
       </tbody>
     </table></div>
+  </div>
+</section>
+<section id="quick-start" class="mist">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="eb.start">per partire — to get started</div>
+      <h2>Quick Start.</h2>
+      <p class="lead" data-i18n="sup.quick.1">A one-time setup with our engineers, with a set scope. You finish with Domani running, your alerts tested and your team ready to use it.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="with" data-i18n="sup.quick.s">With Standard</div>
+        <h3 data-i18n="sup.quick.s1">Your first site</h3>
+        <p class="for" data-i18n="sup.quick.s2">One-time price. You can also buy it without a support plan.</p>
+        <div class="hrs" data-i18n="sup.quick.s3">Up to 8 hours with our engineers</div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.s4">DomaniCloud installed on your server, with its nightly backup checked</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.s5">Your first collector installed and its equipment reporting</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.s6">Alerts connected to your on-call tool, then tested with you</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.s7">Administrator accounts with two-step sign-in</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.s8">A handover session and a written summary of your setup</span></li></ul>
+      </div>
+      <div class="plan">
+        <div class="with" data-i18n="sup.quick.b">With Business</div>
+        <h3 data-i18n="sup.quick.b1">Up to 3 collectors</h3>
+        <p class="for" data-i18n="sup.quick.b2">Included in your first year.</p>
+        <div class="hrs" data-i18n="sup.quick.b3">Up to 20 hours with our engineers</div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b4">Everything in the first-site Quick Start</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b5">Up to 3 collectors, at the sites you choose</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b6">Alert rules tuned to what is normal on your network</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b7">A status page for the people you answer to</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b8">Two training sessions for your team</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.b9">A follow-up after 30 days to quiet noisy alerts</span></li></ul>
+      </div>
+      <div class="plan">
+        <div class="with" data-i18n="sup.quick.p">With Premier</div>
+        <h3 data-i18n="sup.quick.p1">A planned rollout</h3>
+        <p class="for" data-i18n="sup.quick.b2">Included in your first year.</p>
+        <div class="hrs" data-i18n="sup.quick.p3">Up to 40 hours with our engineers</div>
+        <ul><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p4">Everything in the Business Quick Start</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p5">A written rollout plan, led by your named engineer</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p6">Up to 10 collectors set up together</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p7">For MSPs, your first 3 customers set up with your team</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p8">A weekly call until handover</span></li><li><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-i18n="sup.quick.p9">Follow-ups after 30 and 90 days</span></li></ul>
+      </div>
+    </div>
+    <p class="bring"><b data-i18n="sup.quick.w1">What you bring:</b> <span data-i18n="sup.quick.w2">a server for DomaniCloud, a small Ubuntu server at each collector site, sign-in details for the equipment you want watched, and someone who knows your network. Collectors call out, so your sites need no inbound firewall rules.</span></p>
+  </div>
+</section>
+<section id="development">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="eb.develop">lo sviluppo — the development</div>
+      <h2 data-i18n="sup.dev.1">Need Domani to do something new?</h2>
+      <p class="lead" data-i18n="sup.dev.2">Three ways to ask, from a free request to a feature built for you.</p>
+    </div>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div>
+        <h3 data-i18n="sup.dev.3">Community request</h3>
+        <div class="how" data-i18n="sup.dev.4">Free</div>
+        <p data-i18n="sup.dev.5">Post it on the public board, where others can vote for it. We read every one, and we promise no date.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3 data-i18n="sup.new.td">Development hours</h3>
+        <div class="how" data-i18n="sup.dev.6">8 a year with Business, 40 with Premier, more by the block</div>
+        <p data-i18n="sup.dev.7">For small work: a new equipment type, an alert rule, a report, an integration change. You get a written estimate before we start.</p>
+      </div>
+      <div class="card">
+        <div class="tile"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+        <h3 data-i18n="sup.dev.8">Sponsored feature</h3>
+        <div class="how" data-i18n="sup.dev.9">Quoted as a project</div>
+        <p data-i18n="sup.dev.10">For something bigger. We agree the scope, price and delivery date in writing, you try it before release, and we maintain it from then on.</p>
+      </div>
+    </div>
+    <p class="ships" data-i18n="sup.dev.11">Everything we build ships in the open-source product.</p>
   </div>
 </section>
 <section id="audiences" class="mist">
@@ -155,7 +232,7 @@
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
         <h3 data-i18n="sup.audiences.6">Internet service providers</h3>
-        <p data-i18n="sup.audiences.7">A Premier agreement written around your footprint, with round-the-clock response and contractual response times.</p>
+        <p data-i18n="sup.audiences.7">A Premier agreement written around your footprint, with a named engineer and contractual response times.</p>
       </div>
     </div>
   </div>
@@ -167,11 +244,6 @@
       <h2 data-i18n="sup.services.1">Professional services.</h2>
     </div>
     <div class="cards-center">
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
-        <h3 data-i18n="sup.services.2">Onboarding</h3>
-        <p data-i18n="sup.services.3">Collectors provisioned, devices discovered and alerting tuned, with your team trained along the way.</p>
-      </div>
       <div class="card">
         <div class="tile"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
         <h3 data-i18n="sup.services.4">Cantos and Cadenzas</h3>
@@ -187,11 +259,6 @@
         <h3 data-i18n="sup.services.8">Training</h3>
         <p data-i18n="sup.services.9">Sessions for engineers and NOC staff on running, tuning and extending Domani.</p>
       </div>
-      <div class="card">
-        <div class="tile"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
-        <h3 data-i18n="sup.services.10">Sponsored development</h3>
-        <p data-i18n="sup.services.11">A feature you need, built to an agreed scope and date as a quoted project. Everything we build ships in the open-source product.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -202,7 +269,10 @@
       <h2 data-i18n="sup.faq.3">Common questions.</h2>
     </div>
     <div class="faq">
-      <div><h3 data-i18n="sup.faq.4">Is Domani really free?</h3><p data-i18n="sup.faq.5">Yes. The full platform is planned to release as open source in 2027, with no license fee and no per-device charge. A support subscription is optional.</p></div>
+      <div><h3 data-i18n="sup.faq.4">Is Domani really free?</h3><p data-i18n="sup.faq.5">Yes. The full platform is planned to release as open source in 2027, with no license fee and no per-device charge. A Quick Start, a support plan and development are all optional.</p></div>
+      <div><h3 data-i18n="sup.faq.13">Do we need a Quick Start?</h3><p data-i18n="sup.faq.14">No. You can set up Domani yourself. A Quick Start puts our engineers beside you, so you begin with alerts that are already tested.</p></div>
+      <div><h3 data-i18n="sup.faq.15">Does setup use up our development hours?</h3><p data-i18n="sup.faq.16">No. Quick Start hours and development hours are separate, so setting up never takes from what you can ask us to build.</p></div>
+      <div><h3 data-i18n="sup.faq.17">What if development hours run out, or are left over?</h3><p data-i18n="sup.faq.18">You can add a block at any time. Hours last for your plan year and don’t carry over.</p></div>
       <div><h3 data-i18n="sup.faq.6">Do you count devices, sites or metrics?</h3><p data-i18n="sup.faq.7">No. Support is priced by coverage level and the number of collectors. Monitor as much as each collector can carry.</p></div>
       <div><h3 data-i18n="sup.faq.8">What counts as a collector?</h3><p data-i18n="sup.faq.9">A collector is one Domani installation that gathers data, usually one per site or one for a group of nearby sites.</p></div>
       <div><h3 data-i18n="sup.faq.10">Does a support subscription include hosting?</h3><p data-i18n="sup.faq.1">No. Support and hosting are separate. DomaniCloud is yours to host.</p></div>
@@ -220,7 +290,7 @@
   </div>
 </footer>
 <script src="/site.js?v=20261212c"></script>
-<script src="/i18n.js?v=20261221jb"></script>
+<script src="/i18n.js?v=20261228qs"></script>
 <script src="/consent.js?v=20261221ja"></script>
 </body>
 </html>
