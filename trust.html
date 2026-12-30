@@ -68,6 +68,14 @@
   @media(max-width:820px){.tr-shot .shot-frame{max-width:480px;margin:0 auto}}
   footer .fine a{color:inherit;text-decoration:underline}
   @media(max-width:820px){.tr-intro{grid-template-columns:1fr;padding:24px 22px}.tr-grid,.tr-two{grid-template-columns:1fr}.tr-tabs{gap:16px}}
+  .te-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1.35fr 1.35fr 1fr;gap:18px}
+  .te-step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 22px}
+  .te-step h3{margin:12px 0 8px}
+  .te-step p{margin:0;font-size:.95rem;line-height:1.55}
+  .te-n{display:block;width:30px;height:30px;border-radius:50%;background:#E3EEEE;color:var(--teal);font-weight:700;font-size:.9rem;line-height:30px;text-align:center}
+  .te-num{font-size:2.5rem;font-weight:300;line-height:1.1;color:var(--teal);margin:0 0 10px}
+  @media(max-width:1000px){.te-steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.te-steps{grid-template-columns:1fr;gap:12px}.te-step h3{margin:0 0 6px;padding-top:3px}.te-step{padding:16px 18px 18px 62px;position:relative}.te-n{position:absolute;left:18px;top:16px}}
 </style>
 </head>
 <body>
@@ -115,7 +123,7 @@
       </aside>
     </div>
 
-    <nav class="tr-tabs" aria-label="Sections" data-tr-aria-label="t.aria"><a href="#quantum" data-tr="t.q">Quantum-safe</a><a href="#controls" data-tr="t.c">Controls</a><a href="#subprocessors" data-tr="t.s">Subprocessors</a><a href="#compliance" data-tr="t.co">Compliance</a></nav>
+    <nav class="tr-tabs" aria-label="Sections" data-tr-aria-label="t.aria"><a href="#quantum" data-tr="t.q">Quantum-safe</a><a href="#controls" data-tr="t.c">Controls</a><a href="#testing" data-tr="t.te">Testing</a><a href="#subprocessors" data-tr="t.s">Subprocessors</a><a href="#compliance" data-tr="t.co">Compliance</a></nav>
 
     <h2 id="quantum" data-tr="q.h">Quantum-safe connections</h2>
     <p class="tr-lead" data-tr="q.lead">Someone could record encrypted traffic today and keep it until a quantum computer can open it. The console in your browser and the everyday connections between each collector and the console now use a key exchange designed to withstand that.</p>
@@ -179,6 +187,21 @@
         <li data-tr="c9.2">These are our own reviews, not a third-party audit or penetration test</li></ul></div>
     </div>
 
+    <h2 id="testing" data-tr="te.h">How every console release is tested</h2>
+    <p class="tr-lead" data-tr="te.lead">Every change to the Domani console goes through the same full test.</p>
+    <ol class="te-steps">
+      <li class="te-step"><span class="te-n">1</span><h3 data-tr="te1.h">A draft first</h3>
+        <p data-tr="te1.p">Each change is written as a draft, apart from the software that is running.</p></li>
+      <li class="te-step"><span class="te-n">2</span><h3 data-tr="te2.h">Server tests</h3>
+        <div class="te-num" data-tr="te2.n">2,000+</div>
+        <p data-tr="te2.p">Sign-in, who may see which customer, alerts, and what happens when something fails. All of them run twice, the second time on a MariaDB database.</p></li>
+      <li class="te-step"><span class="te-n">3</span><h3 data-tr="te3.h">Checks in a real browser</h3>
+        <div class="te-num">750+</div>
+        <p data-tr="te3.p">A browser sets up an empty console, signs in, makes changes, reloads the page, and checks that they were saved.</p></li>
+      <li class="te-step"><span class="te-n">4</span><h3 data-tr="te4.h">VistaTech Approval</h3>
+        <p data-tr="te4.p">No change goes in by itself. A VistaTech Product Manager has to approve and merge all pull requests.</p></li>
+    </ol>
+
     <h2 id="subprocessors" data-tr="s.h">Subprocessors</h2>
     <p class="tr-lead" data-tr="s.lead">Companies that handle personal information for our website and mailbox. The self-hosted software uses none of them on our behalf.</p>
     <div class="tr-tw"><table>
@@ -217,6 +240,6 @@
 <script src="/site.js?v=20261212c"></script>
 <script src="/i18n.js?v=20261221jb"></script>
 <script src="/consent.js?v=20261221ja"></script>
-<script src="/trust-i18n.js?v=20261227d"></script>
+<script src="/trust-i18n.js?v=20261229a"></script>
 </body>
 </html>
